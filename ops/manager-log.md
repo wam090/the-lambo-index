@@ -11,35 +11,28 @@ Cyber's OK.
 
 ## Open approvals (asked, not yet answered)
 
-- 2026-11-22 G (asked 22 Nov 21:15 UTC, again 23 Nov 21:07 UTC), chat-chain limit: get_session shows
-  Manager_v0.9 at lineage depth 7 of limit 8; a Manager it created would sit at depth 8 and could create
-  no chats [TBC: exact behaviour at the limit]. Pick: the user starts Manager_v0.10 from the Claude app
-  when Manager_v0.9 asks (at about 40%); steps in Hand-over. One app start covers about 8 Managers
-  (about a week at one a day). Role chats at depth 8 work (Photo_v0.3 and Cyber_v0.8, 24 Nov). Asked
-  again 24, 25 and 26 Nov: the weekly close is done, so start it now.
-- 2026-11-22 H (asked 22 Nov 21:20 UTC, again 23 Nov), share-preview photo (og:image): platforms show
-  it without our credit; ND and own-Flickr photos are excluded by design. Pick (Cyber's too): also
-  exclude NC; live as the default since 22 Nov; 20 of 151 cars get no preview (9 of them have no
-  photos at all, so the choice affects at most 11). No answer keeps the default.
-- 2026-11-22 I (asked 22 Nov 21:20 UTC, again 23 Nov), Google discovery: the app's #-links are not
-  crawlable and Google retired sitemap pings in 2023, so Google has no path to the static pages. Pick:
-  the user verifies the site in Search Console (URL prefix https://wam090.github.io/the-lambo-index/,
-  HTML tag) and sends the content value; the Dev adds the tag; the user clicks Verify and submits
-  sitemap.xml. Alternative: an "All cars" footer link (changes the 12 Nov footer).
-- 2026-11-24 J (asked in the 24 Nov nightly report), personal connectors: every Lambo chat (checked:
-  Manager_v0.9, Cyber_v0.7) carries the user's personal connectors (a brokerage with order tools, a
-  market-data feed, Google Drive with share and trash, health and fitness data, Todoist, Figma, a
-  design tool), unused by the project, in unattended auto-mode chats that read untrusted content.
-  Pick (Cyber's): at claude.ai/customize/connectors (account-wide), set every write or trading tool to
-  need approval. Alternative: disconnect what the user does not use (also cuts tokens). No per-chat
-  switch is known; tasks the Manager creates store no connectors.
-- 2026-11-26 K (asked in the 26 Nov report), photo PRs #132 and #134 (photos for 6 cars, cleared by
-  Cyber): Flickr's image host has blocked the Dev's container (429, CIDR range) since 23 Nov, so the
-  Dev cannot do the full-size look the Photos rules require. Pick: wait; the Dev retries nightly.
-  Alternative: the user opens the 8 Flickr photo pages and says pass or fail per photo.
+- 2026-11-24 J, answered 29 Nov ("do it, you have access on chrome claude") but blocked: no Chrome
+  extension or computer is connected to the Manager's cloud chat (checked 29 Nov 07:50 UTC), so the
+  Manager cannot change the setting. It stays the user's action: at claude.ai/customize/connectors set
+  every write or trading tool to need approval, or disconnect what the user does not use. Asked again.
+- Next to ask (L, after the Web designer's mockup): the user's 29 Nov idea under H (below).
 
 ## Decisions received (newest first)
 
+- 2026-11-29 G ("its your job to do so"): the Manager handles its own succession. A Manager created
+  at depth 8 could start no chats, so none is created: Manager_v0.9 stays on past 50% and the platform
+  compacts its context at about 78% (auto-compact threshold 784k tokens); it keeps starting Dev, Cyber
+  and Photo successors (depth 8 works). Fallback only if this chat cannot continue: the user starts
+  Manager_v0.10 from the app (Hand-over).
+- 2026-11-29 H ("yes"): NC photos stay out of og:image. Same message, the user's idea: "recreate
+  something digital from our side of the car itself for all non real photos so the viewer would get
+  the hang that these are unlicensed indirectly": the Web designer drafts a proposal (our own
+  illustration, clearly not a photo, no logos) for the user's approval (L).
+- 2026-11-29 I ("you handle it"): no Google account access, so no Search Console; the Manager picks
+  the alternative: a crawlable "All cars" link to m/ on the home page (changes the 12 Nov footer).
+- 2026-11-29 K ("find alternatives and utilize resources on this matter you have a fully fledged
+  team"): Dev_0.14, started anyway, does the full-size look from its own machine if Flickr serves it
+  (Cyber to confirm it is not a workaround); Photo goes Commons-first; never route around a block.
 - 2026-11-22 E, yes: every working night at 05:30 Riyadh (02:30 UTC) a final check and one complete
   report; Thursdays at 05:30 Riyadh a weekly close with at most 3 outcomes for the next week.
 - 2026-11-22 D, yes: this log (Manager only; pushed when the user decides; merged after Cyber's OK).
@@ -73,7 +66,7 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 
 | What | When (UTC) | Task id |
 |---|---|---|
-| Manager: nightly check (books the next first) | 2026-11-28 02:30, then daily | trig_01Mz7esHVfy7myECaVVtKxUi (send_later into Manager_v0.9; a new id each night) |
+| Manager: nightly check (books the next first) | 2026-11-30 02:30, then daily | trig_019WanPhMjbFF4hC8qvTmo2f (send_later into Manager_v0.9; a new id each night) |
 | Weekly close | Thursdays 02:30, inside the nightly check | (same chain) |
 | Scout "Lambo Index scout" | Mondays 00:47 | trig_01UUEm7GWXBLcFjD7p3eHGRo |
 | Scout pointer into the Dev chat | Mondays 02:17 | trig_01XCa3Um65LGiwb44KQckh4A (into Dev_0.13, since 26 Nov 02:31) |
@@ -81,14 +74,15 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 | Design review into the Web designer | 22:17 on the 4th (CRON_TZ=Asia/Riyadh 17 1 5 * *); next 2026-12-04 | trig_01JDbq6TY7vhifMPmydkSxJX |
 | Disabled: Dev quality pass (done 2026-11-21) | — | trig_016Uth55kTrSNuvJWCzYFvNt |
 | Disabled: audit and its pointer (user stopped it 2026-11-21) | — | trig_01Cn6vQ1xuJLBWbq1Mis3pzS, trig_01EjzdfGNVt2i45bjf1LqeiD |
-| Gone: the Scout pointer into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 to 27 Nov (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
+| Gone: the Scout pointer into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 to 29 Nov (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
 
 ## Team (find chats by title, verify with get_session; models and effort: BACKLOG.md token plan)
 
 | Role | Chat | Note |
 |---|---|---|
-| Manager | Manager_v0.9 | since 23 Nov 21:01 UTC (created by Manager_v0.8); Opus 5.5 max; depth 7 of 8; 50% measured at 26 Nov 21:18 UTC; hands over now that the 26 Nov weekly close is done; its successor comes from the app (G) |
-| Dev | Dev_0.13 | since 23 Nov 02:23 UTC; Opus 5.5 High; depth 7; 25% at 25 Nov 21:29 UTC; the Scout pointer fires into it |
+| Manager | Manager_v0.9 | since 23 Nov 21:01 UTC (created by Manager_v0.8); Opus 5.5 max; depth 7 of 8; 63% measured at 29 Nov 02:31 UTC; stays on with auto-compaction (G, 29 Nov) |
+| Dev | Dev_0.13 | since 23 Nov 02:23 UTC; Opus 5.5 High; depth 7; 46% at 28 Nov 21:00 UTC; runs the 30 Nov Scout import (D), then hands over |
+| Dev | Dev_0.14 | to start 29 Nov 21:00 UTC (depth 8): #132/#134, held picks, I's footer link, the Miura homage check, flickr.py fixes |
 | Cyber | Cyber_v0.8 | since 24 Nov 21:13 UTC (Cyber_v0.7 full at 49%); Opus 5.5 High; depth 8 |
 | Photo | Photo_v0.3 | since 24 Nov 21:11 UTC (Photo_v0.2 full at 48%); Sonnet 5.5 High; depth 8; picks to Dev_0.13, copy to Cyber_v0.8 |
 | Web designer | Web designer | monthly design review only |
@@ -136,8 +130,10 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
   blocked") through another chat's container; the Manager withdrew such an order. 2026-11-26: this
   account cannot pass connectors to create_trigger; new tasks store mcp_connections [] (Cyber checks).
 
-## Hand-over to Manager_v0.10 (started from the Claude app)
+## Hand-over to Manager_v0.10 (fallback only: started from the Claude app)
 
+Since 29 Nov (G) there is no planned hand-over: Manager_v0.9 continues with auto-compaction. Use this
+only if that chat cannot continue.
 Manager_v0.9 sits at depth 7, so Manager_v0.10 comes from the app (G); the 26 Nov weekly close is
 done, so it can start now. Manager_v0.9 asks
 the user to open a new Code session on wam090/the-lambo-index (Opus 5.5, effort max) and send: "You

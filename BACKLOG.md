@@ -62,7 +62,8 @@ history). Record each decision the user makes under Decisions, with its date.
 - 2026-11-12: Footer: concise, grouped, quiet, at the content width. Line 1 the build's data line;
   line 2 three notes with quiet separators (stacked on narrow screens): "Unofficial fan site, not
   affiliated with Automobili Lamborghini", "Photos credited to their authors, under their licences",
-  "Visits counted anonymously, no cookies". smoke checks the exact text on six views.
+  "Visits counted anonymously, no cookies". smoke checks the exact text on six views. 2026-11-29 I:
+  line 1 ends with a quiet "All cars" link to `m/` (smoke checks it too).
 - 2026-11-12: Visits via GoatCounter (site code `thelamboindex`) without its script: a tracking pixel
   per view or car page shown (never filters or searches; old `#/stats` counts as Browse), https only.
   The user reads the counts in GoatCounter's dashboard and weekly email.
@@ -72,7 +73,9 @@ history). Record each decision the user makes under Decisions, with its date.
 - 2026-11-15: A static page per car for search engines. No ads. 2026-11-22 C (user): they start now,
   no longer after the photo gaps. Built 2026-11-22 to Cyber's design review: no robots.txt (crawlers
   read it only at the host root), no JavaScript on the pages, `og:image` only PD, CC0, CC BY, CC BY-SA
-  (no NC until the user decides: Manager, on Cyber's recommendation).
+  (no NC until the user decides: Manager, on Cyber's recommendation). 2026-11-29 H (user, "yes"): NC
+  stays out of `og:image`. 2026-11-29 I (user, "you handle it"): no Search Console (no access to the
+  user's Google account); instead a crawlable "All cars" link to `m/` in the home page footer's data line.
 
 **Photos**
 - 2026-11-08/15/19: Every car should have photos; a limited series or one-off must never have none.
@@ -135,12 +138,8 @@ history). Record each decision the user makes under Decisions, with its date.
       29 Nov, so the full-size look holds #132, #134 and the held picks (p132: ericbaffalie 24715005673,
       25046152090; p147-gandini: pilot_michael 5674842308, 5674851826); the Dev retries in its normal
       flow, stops at the first 429 and never routes around it. Photo works Commons first (2026-11-29).
-- [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202). Waiting on the user: Google
-      Search Console (URL prefix, HTML tag; steps in STATIC_PAGES.md): the Dev adds the tag, the user
-      clicks Verify and submits `sitemap.xml`.
-      Open for the user (through the Manager): NC licences in `og:image` (excluded until then;
-      19 cars have no preview image). Parked (Manager, 2026-11-22): app cards linking to `m/<id>/`,
-      a footer link to `m/`, JSON-LD.
+- [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202; footer link to `m/` 2026-11-29).
+      Parked (Manager, 2026-11-22): app cards linking to `m/<id>/`, JSON-LD.
 - [ ] **Scout import follow-up** (Cyber, non-blocking): a Wikipedia 404 in `opened` satisfies the
       "en.wikipedia.org page read" rule; tighten only if it matters.
 - [ ] **Owned / Wanted tracking** with notes, saved per browser, with export/import (accounts or a

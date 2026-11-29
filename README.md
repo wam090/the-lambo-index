@@ -29,7 +29,7 @@ the full-screen viewer. You need an internet connection for photos and fonts.
 
 Links are shareable: filters, car pages and views live in the URL (`#/m/miura-p400`,
 `#/?family=Countach&decade=1970s`). Every car also has a plain page for search engines and link
-previews, with its lead photo, facts and family (`m/miura-p400/`; all cars at `m/`).
+previews, with its lead photo, facts and family (`m/miura-p400/`; all cars at `m/`, linked from the footer).
 
 ## How it's built
 
