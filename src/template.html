@@ -360,6 +360,9 @@ button{cursor:pointer}
 .foot{border-top:1px solid var(--line);padding-block:20px 32px;color:var(--faint);font-size:12px;line-height:1.6}
 .foot .wrap{display:grid;gap:2px}
 .foot p{margin:0}
+.foot-data a{color:var(--muted);text-underline-offset:2px}
+.foot-data a:hover{color:var(--text)}
+.foot-data a::before{content:"·";display:inline-block;margin:0 .55em;color:var(--faint)}
 .foot ul{list-style:none;margin:0;padding:0}
 .foot li{display:inline}
 .foot li + li::before{content:"·";margin:0 .55em}
@@ -639,7 +642,7 @@ a.tile{text-decoration:none;color:inherit}
 
 <footer class="foot">
   <div class="wrap">
-    <p id="foot-l"></p>
+    <p class="foot-data"><span id="foot-l"></span><a id="all-cars" href="m/">All cars</a></p>
     <ul class="foot-notes" id="foot-notes">
       <li id="fan-note">Unofficial fan site, not affiliated with Automobili Lamborghini</li>
       <li id="photo-note">Photos credited to their authors, under their licences</li>

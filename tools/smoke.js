@@ -107,6 +107,7 @@ const expect = (ok, msg) => { if (!ok) problems.push(msg); };
       const notes = await page.$$eval('#foot-notes li', (els) => els.map((e) => e.textContent.trim()));
       expect(await page.isVisible('#fan-note') && JSON.stringify(notes) === JSON.stringify(NOTES), `footer: notes missing or changed on ${h}: ${JSON.stringify(notes)}`);
       expect(DATA.test(((await page.textContent('#foot-l')) || '').trim()), `footer: data line wrong on ${h}`);
+      expect(await page.isVisible('#all-cars') && (await page.getAttribute('#all-cars', 'href')) === 'm/' && ((await page.textContent('#all-cars')) || '').trim() === 'All cars', `footer: the "All cars" link to m/ is missing or changed on ${h}`);
     }
     expect(localHits === 0, `visits: ${localHits} counter requests from a file:// page, expected none`);
 
@@ -160,6 +161,10 @@ const expect = (ok, msg) => { if (!ok) problems.push(msg); };
     await app.goto(SITE + '#/');
     await app.waitForSelector('#grid .card', { timeout: 10000 });
     expect(await app.$eval('link[rel="canonical"]', (l) => l.href).catch(() => '') === SITE, 'index.html: canonical link missing or wrong');
+    // Decision I (user, 2026-11-29): a crawlable "All cars" link from the home page to m/, in the HTML itself.
+    expect(/<a id="all-cars" href="m\/">All cars<\/a>/.test(fs.readFileSync(PAGE, 'utf8')), 'index.html: the "All cars" footer link is not in the page source');
+    expect(await app.$eval('#all-cars', (a) => a.href).catch(() => '') === SITE + 'm/', 'index.html: the "All cars" link does not lead to m/');
+    { const r = await sp.goto(SITE + 'm/'); expect(r && r.status() === 200, 'm/: the "All cars" page is not served'); }
     const facts = (pg, scope) => pg.$$eval(`${scope} dl.facts dt`, (dts) => dts.map((dt) => [dt.textContent.trim(), dt.nextElementSibling.textContent.replace(/\s+/g, ' ').trim()]));
     const meta = (prop) => sp.$eval(`meta[property="${prop}"]`, (m) => m.content).catch(() => null);
     for (const c of cars) {
