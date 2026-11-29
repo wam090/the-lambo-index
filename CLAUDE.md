@@ -53,7 +53,7 @@ BACKLOG.md: follow them; "your call" items there are the user's.
   wake disabled); Dev Scout pointer `trig_01XCa3Um65LGiwb44KQckh4A` (Mondays 02:17 UTC, prompt in
   REFRESH.md Setup: the Dev reads the run's metadata with `get_trigger`, or the Manager hears it
   is missing); Photo hunt
-  `trig_01RMsnmxHEHNumU6c4EhSKAD` (`5 21 * * *`, deleted when the gaps are fixed); the design review.
+  `trig_01RMsnmxHEHNumU6c4EhSKAD` (`5 21 */2 * *`, deleted when the gaps are fixed); the design review.
 
 Models and effort per role: the token plan in BACKLOG.md Decisions; the Manager sets them for a successor.
 - **Report** when you finish a task or hit a blocker, and only then (no progress notes, one message

@@ -248,5 +248,35 @@
     "lu": "https://creativecommons.org/licenses/by-sa/4.0/"
    }
   ]
+ },
+ "aventador-50": {
+  "source": "Commons search (outside the car's categories)",
+  "images": [
+   {
+    "t": "2013 Lamborghini Aventador 50th Anniversario Porrentruy.jpg",
+    "h": "0/00",
+    "n": "2013_Lamborghini_Aventador_50th_Anniversario_Porrentruy.jpg",
+    "w": 5050,
+    "ht": 2809,
+    "a": "MrWalkr",
+    "l": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0/"
+   }
+  ]
+ },
+ "murcielago-40th": {
+  "source": "Commons search (outside the car's categories)",
+  "images": [
+   {
+    "t": "Lamborghini Murcielago 40th anniversary edition.jpg",
+    "h": "e/e6",
+    "n": "Lamborghini_Murcielago_40th_anniversary_edition.jpg",
+    "w": 1024,
+    "ht": 815,
+    "a": "Jordan Walker",
+    "l": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ]
  }
 }

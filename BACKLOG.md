@@ -124,8 +124,8 @@ history). Record each decision the user makes under Decisions, with its date.
 
 ## Next
 
-- [ ] **Photo gaps** (27 of 153 cars under 4 photos on 2026-11-29, 10 with none; new that night:
-      aventador-miura-homage 2, revuelto-miura-60 none): Photo (Photo_v0.x) sends
+- [ ] **Photo gaps** (26 of 153 cars under 4 photos on 2026-11-29, 10 with none; new that night:
+      aventador-miura-homage 2, revuelto-miura-60 none; aventador-50 reached 4): Photo (Photo_v0.x) sends
       verified picks; the Dev checks each at full size and applies it. The 6 empty-state cars (urus-st-x,
       sc20, invencible, autentica, miura-jota, countach-evoluzione) have nothing legal (press, game, LEGO,
       a Jota-spec conversion, magazine scans): Photo retries on 2026-12-03, and the Manager asks the user
@@ -135,7 +135,10 @@ history). Record each decision the user makes under Decisions, with its date.
       account). Nothing legal yet: temerario-spyder (only press re-posts), urus-se-performante, bravo
       (2026-11-22); lm001, lma002, huracan-stj, fenomeno-roadster (2026-11-21). urus-concept needs a
       1280 px or larger photo to replace Urusside.jpg. Rejected: Automotive Rhythms (artvlive, media
-      outlet). Photo's next: aventador-50, gallardo-squadra-corse, 350-gts, p147-gandini, raptor.
+      outlet). Flickr's image host blocks the Dev's container (429, "CIDR range blocked") on 23-26 and
+      29 Nov, so the full-size look holds #132, #134 and the held picks (p132: ericbaffalie 24715005673,
+      25046152090; p147-gandini: pilot_michael 5674842308, 5674851826); the Dev retries in its normal
+      flow, stops at the first 429 and never routes around it. Photo works Commons first (2026-11-29).
 - [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202; footer link to `m/` 2026-11-29).
       Parked (Manager, 2026-11-22): app cards linking to `m/<id>/`, JSON-LD.
 - [ ] **Scout import follow-up** (Cyber, non-blocking): a Wikipedia 404 in `opened` satisfies the
@@ -152,8 +155,6 @@ history). Record each decision the user makes under Decisions, with its date.
 - [ ] **"All photos" link to a Commons category that does not exist** (low priority): the car page
       links `cats[0]` even when Commons has no such category (aventador-miura-homage,
       revuelto-miura-60, temerario-super-trofeo); hide it when `images.py` found no category photos.
-- [ ] **flickr.py lm001 pattern** (low priority): it matches description text, so all 8 lm001
-      candidates were the production LM002 (Photo_v0.3, 2026-11-25). Match titles only or exclude LM002.
 
 ## Ideas
 
