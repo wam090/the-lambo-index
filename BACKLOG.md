@@ -131,7 +131,10 @@ history). Record each decision the user makes under Decisions, with its date.
       account). Nothing legal yet: temerario-spyder (only press re-posts), urus-se-performante, bravo
       (2026-11-22); lm001, lma002, huracan-stj, fenomeno-roadster (2026-11-21). urus-concept needs a
       1280 px or larger photo to replace Urusside.jpg. Rejected: Automotive Rhythms (artvlive, media
-      outlet). Photo's next: aventador-50, gallardo-squadra-corse, 350-gts, p147-gandini, raptor.
+      outlet). Flickr's image host blocks the Dev's container (429, "CIDR range blocked") on 23-26 and
+      29 Nov, so the full-size look holds #132, #134 and the held picks (p132: ericbaffalie 24715005673,
+      25046152090; p147-gandini: pilot_michael 5674842308, 5674851826); the Dev retries in its normal
+      flow, stops at the first 429 and never routes around it. Photo works Commons first (2026-11-29).
 - [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202). Waiting on the user: Google
       Search Console (URL prefix, HTML tag; steps in STATIC_PAGES.md): the Dev adds the tag, the user
       clicks Verify and submits `sitemap.xml`.
@@ -149,8 +152,6 @@ history). Record each decision the user makes under Decisions, with its date.
       LP500 S (321–323), Urraco P200 (66–77), Murciélago SV (186 claimed, 268 found by a registry),
       Miura SVJ (about six), Diablo SV-R (31–34). Countach 25th Anniversary: 657 or 658. Gallardo
       LP560-4 restyle: Walter de Silva (Wikipedia) or Filippo Perini; we keep the original designer.
-- [ ] **flickr.py lm001 pattern** (low priority): it matches description text, so all 8 lm001
-      candidates were the production LM002 (Photo_v0.3, 2026-11-25). Match titles only or exclude LM002.
 
 ## Ideas
 
