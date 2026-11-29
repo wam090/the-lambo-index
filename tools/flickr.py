@@ -63,7 +63,9 @@ QUERIES = {
     "jarama-s": (["Lamborghini Jarama S", "Lamborghini Jarama GTS", "Lamborghini Jarama 400 GTS"],
                  r"Jarama[ -]?(?:400 ?)?GTS|Jarama S\b"),
     "urraco-p200": (["Lamborghini Urraco P200"], r"P ?200"),
-    "lm001": (["Lamborghini LM001", "Lamborghini LM 001"], r"LM ?0?01\b"),
+    "lm001": (["Lamborghini LM001", "Lamborghini LM 001"], r"LM ?0?01\b"),   # title only: see TITLE_ONLY
+    "p147-gandini": (["Lamborghini P147", "Lamborghini P 147", "Lamborghini P147 Gandini", "Gandini P147"],
+                     r"\bP ?147\b"),
     "lma002": (["Lamborghini LMA002", "Lamborghini LMA 002", "Lamborghini LMA"], r"LMA"),
     "countach-qvx": (["Lamborghini QVX", "Countach QVX", "Spice QVX Group C"], r"QVX"),
     "portofino": (["Lamborghini Portofino concept", "Chrysler Lamborghini Portofino", "Chrysler Portofino concept",
@@ -90,6 +92,11 @@ QUERIES = {
     "revuelto-sv": (["Lamborghini Revuelto SV"], r"Revuelto SV|Revuelto Super ?veloce"),
 }
 
+# Cars whose pattern must be in the photo's title, not its description, and title words that rule a
+# photo out: LM002 descriptions often tell the LM001's story (all 8 lm001 candidates were LM002s,
+# Photo_v0.3, 2026-11-25).
+TITLE_ONLY = {"lm001": re.compile(r"\bLMA? ?0?02\b", re.I)}
+
 # Accounts whose licences cannot be relied on: scans of printed promotional cards, re-uploaded
 # Lamborghini press photos, LEGO models. Skipped on every run.
 BLOCKED = {"autohistorian", "druidabruxux", "lancastervanderbilt", "lancaster vanderbilt",
@@ -100,7 +107,9 @@ BLOCKED = {"autohistorian", "druidabruxux", "lancastervanderbilt", "lancaster va
            "carphotosbyrichard", "28826708@n03",   # ask-first notice; erdero: always-like-to-know
            "erdero", "12309043@n05",               # notice (Manager, 2026-11-25, user rule 2026-11-22 A)
            "getpalmd", "28333717@n05",             # media account (Cyber, 2026-11-25)
-           "vandroid", "45135721@n07", "pedrosouzamg"}   # scans of prints; game screenshots
+           "vandroid", "45135721@n07", "pedrosouzamg",   # scans of prints; game screenshots
+           "jalopnik", "autowp.ru", "55699535@n00", "131790341@n03",   # media and re-posting (2026-11-29)
+           "palmer8", "8593589@n08"}               # mixed account with commissioned work (Cyber, 2026-11-26)
 TOY = re.compile(r"\blego\b|\b7\d{4}\b|speed champions|technic|brick|minifig|\bmoc\b", re.I)
 
 # Extra search terms per car from a Scout photo hunt (written by tools/scout_import.py hunt, which
@@ -216,6 +225,10 @@ def find(car, embed=False):
             if not ok_licence or p.get("id") in found or who & BLOCKED:
                 continue
             text = fold(p.get("title", "") + " " + p.get("description", ""))
+            title_only = TITLE_ONLY.get(car["id"])
+            if title_only and (title_only.search(fold(p.get("title", "")))
+                               or (want and not want.search(fold(p.get("title", ""))))):
+                continue
             if (want and not want.search(text)) or BAD.search(p.get("title", "")) or TOY.search(text):
                 continue
             if "lamborghini" not in text.lower() and car["id"] != "portofino":
