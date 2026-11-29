@@ -92,6 +92,8 @@ history). Record each decision the user makes under Decisions, with its date.
   photos left 350-gts; kyter, darylchapman and raphael_belly_photography are in `BLOCKED`.
 - 2026-11-22 B (user): countach-lp500 keeps its 2 photos of the 2021 factory recreation as the car's
   own ("the car came to existence"); Photo's 2 new own-Flickr photos of it are not added.
+- 2026-11-25 (the Manager, under user rule 2026-11-22 A): Richard Spiegelman's 2 portofino photos (ask-first
+  notice) and Eric Rosendahl's 2 raptor photos ("always like to know") dropped; both cars now have 1.
 - 2026-11-18: Exterior photos only on car pages (interiors, engines, details maybe later in a
   deep-dive section); the lead photo is an exterior.
 - 2026-11-15/16: Only real cars: no toys, die-cast or scale models, LEGO or other models in any
@@ -139,13 +141,8 @@ history). Record each decision the user makes under Decisions, with its date.
       Open for the user (through the Manager): NC licences in `og:image` (excluded until then;
       19 cars have no preview image). Parked (Manager, 2026-11-22): app cards linking to `m/<id>/`,
       a footer link to `m/`, JSON-LD.
-- [ ] **Scout import follow-ups** (Cyber, non-blocking): (1) when a fill pairs Wikipedia with an
-      `EXTRA_HOSTS` page, grep the raw article for that host; if it is the citation for the value, the
-      two sources are one: leave it blank (add to REFRESH.md Dev steps); the format comment in
-      `scout_import.py` should say v2 `opened`/`unreachable` may list `EXTRA_HOSTS`. (2) A Wikipedia
-      404 in `opened` satisfies the "en.wikipedia.org page read" rule; tighten only if it matters.
-      (3) Gap ids come from the working `catalog.py`, so a valid fill can be rejected if main changed
-      after the run: compute them from `git rev-list -1 --before=<fire time> origin/main`.
+- [ ] **Scout import follow-up** (Cyber, non-blocking): a Wikipedia 404 in `opened` satisfies the
+      "en.wikipedia.org page read" rule; tighten only if it matters.
 - [ ] **Owned / Wanted tracking** with notes, saved per browser, with export/import (accounts or a
       shared store would be needed for anything more).
 - [ ] **Spec doubts.** Temerario Super Trofeo (added 2026-11-23, no photos yet: none on Commons): power
@@ -155,6 +152,8 @@ history). Record each decision the user makes under Decisions, with its date.
       LP500 S (321–323), Urraco P200 (66–77), Murciélago SV (186 claimed, 268 found by a registry),
       Miura SVJ (about six), Diablo SV-R (31–34). Countach 25th Anniversary: 657 or 658. Gallardo
       LP560-4 restyle: Walter de Silva (Wikipedia) or Filippo Perini; we keep the original designer.
+- [ ] **flickr.py lm001 pattern** (low priority): it matches description text, so all 8 lm001
+      candidates were the production LM002 (Photo_v0.3, 2026-11-25). Match titles only or exclude LM002.
 
 ## Ideas
 
