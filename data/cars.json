@@ -11616,6 +11616,48 @@
    ]
   },
   {
+   "id": "aventador-miura-homage",
+   "family": "Aventador",
+   "name": "Aventador LP700-4 Miura Homage",
+   "kind": "Limited series",
+   "year": 2016,
+   "end": null,
+   "body": "Coupé",
+   "engine": "6.5 L V12",
+   "eng": "V12",
+   "cv": 700,
+   "units": 50,
+   "designer": "Filippo Perini",
+   "wiki": "Lamborghini Aventador",
+   "note": "Two-tone edition for the Miura's 50th anniversary, shown at Goodwood 2016.",
+   "cats": [
+    "Lamborghini Aventador Miura Homage"
+   ],
+   "debut": false,
+   "imgs": [
+    {
+     "t": "2016 Lamborghini Aventador Miura Homage SCD 24.jpg",
+     "h": "1/1a",
+     "n": "2016_Lamborghini_Aventador_Miura_Homage_SCD_24.jpg",
+     "w": 4666,
+     "ht": 2551,
+     "a": "MrWalkr",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "t": "Lamborghini Aventador LP700-4 Miura Homage.jpg",
+     "h": "0/03",
+     "n": "Lamborghini_Aventador_LP700-4_Miura_Homage.jpg",
+     "w": 3500,
+     "ht": 1626,
+     "a": "DaanHoffmann",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
    "id": "aventador-s",
    "family": "Aventador",
    "name": "Aventador S",
@@ -15631,6 +15673,27 @@
      ]
     }
    ]
+  },
+  {
+   "id": "revuelto-miura-60",
+   "family": "Revuelto",
+   "name": "Revuelto Miura 60° Homage",
+   "kind": "Limited series",
+   "year": 2026,
+   "end": null,
+   "body": "Coupé",
+   "engine": "6.5 L V12 plug-in hybrid, three electric motors",
+   "eng": "Hybrid V12",
+   "cv": 1015,
+   "units": 99,
+   "designer": "Mitja Borkert",
+   "wiki": "Lamborghini Revuelto",
+   "note": "Ad Personam edition in historic Miura colours for the Miura's 60th anniversary, shown at Monterey 2026.",
+   "cats": [
+    "Lamborghini Revuelto Miura 60° Homage"
+   ],
+   "debut": false,
+   "imgs": []
   },
   {
    "id": "temerario-spyder",

@@ -124,7 +124,8 @@ history). Record each decision the user makes under Decisions, with its date.
 
 ## Next
 
-- [ ] **Photo gaps** (25 of 151 cars under 4 photos on 2026-11-23, 9 with none): Photo (Photo_v0.x) sends
+- [ ] **Photo gaps** (27 of 153 cars under 4 photos on 2026-11-29, 10 with none; new that night:
+      aventador-miura-homage 2, revuelto-miura-60 none): Photo (Photo_v0.x) sends
       verified picks; the Dev checks each at full size and applies it. The 6 empty-state cars (urus-st-x,
       sc20, invencible, autentica, miura-jota, countach-evoluzione) have nothing legal (press, game, LEGO,
       a Jota-spec conversion, magazine scans): Photo retries on 2026-12-03, and the Manager asks the user
@@ -148,6 +149,9 @@ history). Record each decision the user makes under Decisions, with its date.
       LP500 S (321–323), Urraco P200 (66–77), Murciélago SV (186 claimed, 268 found by a registry),
       Miura SVJ (about six), Diablo SV-R (31–34). Countach 25th Anniversary: 657 or 658. Gallardo
       LP560-4 restyle: Walter de Silva (Wikipedia) or Filippo Perini; we keep the original designer.
+- [ ] **"All photos" link to a Commons category that does not exist** (low priority): the car page
+      links `cats[0]` even when Commons has no such category (aventador-miura-homage,
+      revuelto-miura-60, temerario-super-trofeo); hide it when `images.py` found no category photos.
 - [ ] **flickr.py lm001 pattern** (low priority): it matches description text, so all 8 lm001
       candidates were the production LM002 (Photo_v0.3, 2026-11-25). Match titles only or exclude LM002.
 
