@@ -85,6 +85,11 @@ else the date in the existing `sitemap.xml` (the file is its own memory; no extr
 404); one under `/the-lambo-index/` is ignored, so it would do nothing. The sitemap goes to Google
 through Search Console instead. A root robots.txt needs a separate `wam090.github.io` repo: not worth it.
 
+**How Google finds the pages** (user, 2026-11-29 I): the home page footer's data line ends with a plain
+`<a id="all-cars" href="m/">All cars</a>` in the HTML itself (no JavaScript needed to see it); `m/` links
+every car page. Search Console is not used (no access to the user's Google account); the steps below
+stay in case the user ever sets it up.
+
 ## IndexNow (Bing, Yandex, Seznam, Naver; Google does not use it)
 Key file `<key>.txt` at the repo root; requests send `keyLocation` = `SITE + "<key>.txt"`, which by the
 protocol limits the key to URLs under `/the-lambo-index/`. The key is made once with
@@ -122,7 +127,7 @@ list live in `build.py` and need Cyber's review to change. Files table, Commands
 reaches the app through the data, so pages and app cannot disagree. `FAMILY_WORDS` stays. hp and kW
 are computed in Python with round-half-up to match JavaScript's `Math.round`.
 
-## Google Search Console (needs the user's Google account)
+## Google Search Console (not used: needs the user's Google account)
 1. search.google.com/search-console → Add property → **URL prefix** →
    `https://wam090.github.io/the-lambo-index/` (a Domain property needs DNS, impossible on github.io).
 2. Other verification methods → **HTML tag**. Google shows
@@ -132,8 +137,8 @@ are computed in Python with round-half-up to match JavaScript's `Math.round`.
 4. Sitemaps → enter `sitemap.xml` → Submit. Optional: Bing Webmaster Tools can import the property.
 
 ## Not in this design (each needs the user's OK; listed so nobody adds them quietly)
-App cards linking to `m/<id>/` with the click caught by the app (the strongest crawl signal); a footer
-link to `m/`; more photos per static page; structured data (JSON-LD).
+App cards linking to `m/<id>/` with the click caught by the app (the strongest crawl signal); more
+photos per static page; structured data (JSON-LD).
 
 ## Outcome we cannot control
 Live is not indexed: Google decides when and whether to index a github.io sub-path; expect days to weeks
