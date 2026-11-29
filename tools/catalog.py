@@ -255,6 +255,8 @@ CARS = [
       ["Lamborghini Centenario Roadster"], "Lamborghini Centenario", "Twenty open Centenarios."),
     E("aventador-sv-roadster", "Aventador", "Aventador LP750-4 SV Roadster", "Limited series", 2016, 2017, "Roadster", "6.5 L V12", "V12", 750, 500, PERINI,
       ["Lamborghini Aventador LP750-4 SV Roadster", "Lamborghini Aventador SV Roadster"], "Lamborghini Aventador", "Open Superveloce."),
+    E("aventador-miura-homage", "Aventador", "Aventador LP700-4 Miura Homage", "Limited series", 2016, None, "Coupé", "6.5 L V12", "V12", 700, 50, PERINI,
+      ["Lamborghini Aventador Miura Homage"], "Lamborghini Aventador", "Two-tone edition for the Miura's 50th anniversary, shown at Goodwood 2016."),
     E("aventador-s", "Aventador", "Aventador S", "Production", 2016, 2021, "Coupé", "6.5 L V12", "V12", 740, None, PERINI,
       ["Lamborghini Aventador S coupé", "Lamborghini Aventador S"], "Lamborghini Aventador", "Facelift with four-wheel steering."),
     E("huracan-performante", "Huracan", "Huracán Performante", "Production", 2017, 2019, "Coupé", "5.2 L V10", "V10", 640, None, PERINI,
@@ -336,6 +338,8 @@ CARS = [
       ["Lamborghini Urus SE Performante"], "Lamborghini Urus", "Lighter, sharper plug-in hybrid Urus; the most powerful Urus yet."),
     E("revuelto-sv", "Revuelto", "Revuelto SV", "Limited series", 2026, 0, "Coupé", "6.5 L V12 plug-in hybrid, three electric motors", "Hybrid V12", 1065, 1963, BORKERT,
       ["Lamborghini Revuelto SV"], "Lamborghini Revuelto", "Sharper Revuelto with 50 CV more; the most powerful series-production Lamborghini."),
+    E("revuelto-miura-60", "Revuelto", "Revuelto Miura 60° Homage", "Limited series", 2026, None, "Coupé", "6.5 L V12 plug-in hybrid, three electric motors", "Hybrid V12", 1015, 99, BORKERT,
+      ["Lamborghini Revuelto Miura 60° Homage"], "Lamborghini Revuelto", "Ad Personam edition in historic Miura colours for the Miura's 60th anniversary, shown at Monterey 2026."),
     E("temerario-spyder", "Temerario", "Temerario Spyder", "Production", 2026, 0, "Roadster", "4.0 L twin-turbo V8 plug-in hybrid", "Hybrid V8", 920, None, CS,
       ["Lamborghini Temerario Spyder"], "Lamborghini Temerario", "Open Temerario with Lamborghini's first retractable hardtop; unveiled in Los Angeles in November 2026."),
 ]
