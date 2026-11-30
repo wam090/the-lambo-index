@@ -55,7 +55,7 @@ Cyber's OK.
 
 | Outcome | Due (Riyadh) | Status |
 |---|---|---|
-| Scout run of Mon 30 Nov handled the same day (PR merged, or run verified with nothing new) | Mon 30 Nov | open |
+| Scout run of Mon 30 Nov handled the same day (PR merged, or run verified with nothing new) | Mon 30 Nov | met 30 Nov: Dev_0.13 verified the run, nothing new, no PR (pointer fired 02:17 UTC, SUCCEEDED) |
 | Scout import follow-ups (1) and (3) in BACKLOG merged before that run | Sun 29 Nov | done 26 Nov (#140, cleared at c95bcf2) |
 | Cars with fewer than 4 photos: 25 → 21 (#132 and #134 alone get there) | Thu 3 Dec | open; needs the Dev's full-size look (K); 26 Nov picks held: p132 +2, p147-gandini +2 (the latter also needs a flickr.py search fix for "P 147") |
 
@@ -66,40 +66,39 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 
 | What | When (UTC) | Task id |
 |---|---|---|
-| Manager: nightly check (books the next first) | 2026-11-30 02:30, then daily | trig_019WanPhMjbFF4hC8qvTmo2f (send_later into Manager_v0.9; a new id each night) |
+| Manager: nightly check (books the next first) | 2026-12-01 02:30, then daily | trig_01PXEXnWyUGX4pxs1BJjtfz7 (send_later into Manager_v0.9; a new id each night) |
 | Weekly close | Thursdays 02:30, inside the nightly check | (same chain) |
 | Scout "Lambo Index scout" | Mondays 00:47 | trig_01UUEm7GWXBLcFjD7p3eHGRo |
-| Scout pointer into the Dev chat | Mondays 02:17 | trig_01XCa3Um65LGiwb44KQckh4A (into Dev_0.13, since 26 Nov 02:31) |
-| Photo hunt into Photo_v0.3 | daily 21:05 | trig_01RMsnmxHEHNumU6c4EhSKAD (no connectors) |
+| Scout pointer into the Dev chat | Mondays 02:17 | trig_01JJwFnMSioxsrqfVdH8hAJB (into Dev_0.14, since 30 Nov 02:33 UTC; first run 7 Dec) |
+| Photo hunt into Photo_v0.3 | every second day 21:05 (5 21 */2 * *); next 1 Dec | trig_01RMsnmxHEHNumU6c4EhSKAD (no connectors) |
 | Design review into the Web designer | 22:17 on the 4th (CRON_TZ=Asia/Riyadh 17 1 5 * *); next 2026-12-04 | trig_01JDbq6TY7vhifMPmydkSxJX |
 | Disabled: Dev quality pass (done 2026-11-21) | — | trig_016Uth55kTrSNuvJWCzYFvNt |
 | Disabled: audit and its pointer (user stopped it 2026-11-21) | — | trig_01Cn6vQ1xuJLBWbq1Mis3pzS, trig_01EjzdfGNVt2i45bjf1LqeiD |
-| Gone: the Scout pointer into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 to 29 Nov (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
+| Gone: the Scout pointer into Dev_0.13, trig_01XCa3Um65LGiwb44KQckh4A (deleted 30 Nov 02:34 UTC after its 30 Nov run), and into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 to 30 Nov (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
 
 ## Team (find chats by title, verify with get_session; models and effort: BACKLOG.md token plan)
 
 | Role | Chat | Note |
 |---|---|---|
-| Manager | Manager_v0.9 | since 23 Nov 21:01 UTC (created by Manager_v0.8); Opus 5.5 max; depth 7 of 8; 63% measured at 29 Nov 02:31 UTC; stays on with auto-compaction (G, 29 Nov) |
-| Dev | Dev_0.13 | since 23 Nov 02:23 UTC; Opus 5.5 High; depth 7; 46% at 28 Nov 21:00 UTC; runs the 30 Nov Scout import (D), then hands over |
-| Dev | Dev_0.14 | to start 29 Nov 21:00 UTC (depth 8): #132/#134, held picks, I's footer link, the Miura homage check, flickr.py fixes |
+| Manager | Manager_v0.9 | since 23 Nov 21:01 UTC (created by Manager_v0.8); Opus 5.5 max; depth 7 of 8; 78% measured at 30 Nov 02:32 UTC; stays on with auto-compaction (G, 29 Nov) |
+| Dev | Dev_0.14 | since 29 Nov 21:01 UTC (created by Manager_v0.9); Opus 5.5 High; depth 8; 29% at 29 Nov 21:22 UTC; Scout pointer from 7 Dec; #132/#134, held picks, scout_import nits, the pointer-id PR. Dev_0.13 archived 30 Nov 02:35 UTC (30 Nov Scout run verified, nothing to import; handed over) |
 | Cyber | Cyber_v0.8 | since 24 Nov 21:13 UTC (Cyber_v0.7 full at 49%); Opus 5.5 High; depth 8 |
-| Photo | Photo_v0.3 | since 24 Nov 21:11 UTC (Photo_v0.2 full at 48%); Sonnet 5.5 High; depth 8; picks to Dev_0.13, copy to Cyber_v0.8 |
+| Photo | Photo_v0.3 | since 24 Nov 21:11 UTC (Photo_v0.2 full at 48%); Sonnet 5.5 High; depth 8; picks to Dev_0.14, copy to Cyber_v0.8 |
 | Web designer | Web designer | monthly design review only |
 
 ## Open loops
 
-- Dev_0.13: PR #132 (Photo hunt 2026-11-23: 350-gts +2, aventador-50 +1, gallardo-squadra-corse +1,
+- Dev_0.14 (handed over by Dev_0.13, 30 Nov): PR #132 (Photo hunt 2026-11-23: 350-gts +2, aventador-50 +1, gallardo-squadra-corse +1,
   murcielago-40th +1; cleared at dc96b1f) and PR #134 (24 Nov: cheetah +2, diablo-vt-60-se +1; cleared
   at 8ba5160) slipped two nights: live.staticflickr.com returned 429 ("CIDR range blocked") to the
   Dev's container on 23-24 and 24-25 Nov, while Photo_v0.3's container loaded it on 24 Nov 21:11 UTC.
   Still blocked on 25-26 Nov. The Dev retries nightly from its own container only: routing around the
   block through another chat's container would work around a site's protection, so the Manager's
   fallback was withdrawn on 25 Nov (K). Both PRs now conflict with main: the Dev merges main in,
-  rebuilds, and Cyber re-checks before the merge. Then the Search Console tag once the user sends it (I).
-  Low priority: tools/flickr.py's lm001 pattern matches description text (all 8 candidates were LM002).
-- Dev_0.13 records the new Scout pointer trig_01XCa3Um65LGiwb44KQckh4A in tools/REFRESH.md (Setup and
-  Dev step 1) and CLAUDE.md through a PR before Mon 30 Nov 02:17 UTC; Cyber_v0.8 confirms the task with
+  rebuilds, and Cyber re-checks before the merge (re-cleared 29 Nov at 674ed13 and 1b4042f; main moved
+  again with #143-#145, so once more). Blocked again on 29 Nov (Dev_0.14).
+- Dev_0.14 records the new Scout pointer trig_01JJwFnMSioxsrqfVdH8hAJB (created 30 Nov 02:33 UTC) in
+  tools/REFRESH.md (Setup and Dev step 1) and CLAUDE.md through a PR before Mon 7 Dec 02:17 UTC; Cyber_v0.8 confirms the task with
   get_trigger (prompt byte-identical, mcp_connections []).
 - Photo: urus-concept still needs a photo of 1280 px or more (Otis Blank's 1024 px one,
   flickr:7978099184, is already on the page, so Urusside.jpg stays); temerario-super-trofeo and
@@ -108,8 +107,8 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
   Photo_v0.3, 24 Nov).
 - portofino and raptor fell to 1 photo each on 25 Nov (#136: ask-first and tell-me notices, rule A).
 - 26 Nov (Manager): raptor's palmer8 photos rejected (Cyber: a mixed account with commissioned work);
-  portofino's jerryhendricks crop not waived (not the whole car). The Dev's next flickr.py PR: palmer8
-  into BLOCKED, the "P 147" search and the lm001 pattern.
+  portofino's jerryhendricks crop not waived (not the whole car). The flickr.py fixes (palmer8 in
+  BLOCKED, the "P 147" search, the lm001 pattern) merged in #137 and #145.
 - Checks to carry with the user (not approvals): B was read as "do not add Photo's 2 new
   countach-lp500 photos" (the user may say "add them"); Dev effort: the token plan's "Extreme" read as
   xhigh for coding (Dev_0.12), High otherwise (Dev_0.13); the user may say "max". F is closed (moot).
