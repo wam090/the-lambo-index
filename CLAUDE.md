@@ -231,9 +231,9 @@ python3 tools/indexnow.py               # after a merge that changed pages, once
 5. Commit sources and outputs together, push your session branch, open a PR and merge it yourself
    after Cyber's OK; the OK covers only the head Cyber reviewed: a later commit, however small, needs
    Cyber's re-check first (2026-11-22). Merge through `gh api`, pinned to that head, so GitHub refuses
-   it if the head moved: `gh api -X PUT repos/wam090/the-lambo-index/pulls/<n>/merge -f sha=<full
-   cleared sha> -f merge_method=merge` (a draft first: `gh api -X POST
-   repos/wam090/the-lambo-index/pulls/<n>/ccr/ready_for_review`). The next chat starts from `main`.
+   it if the head moved (a draft first gets `gh api -X POST repos/wam090/the-lambo-index/pulls/<n>/ccr/ready_for_review`):
+   `gh api -X PUT repos/wam090/the-lambo-index/pulls/<n>/merge -f sha=<full_cleared_sha> -f merge_method=merge`
+   The next chat starts from `main`.
 6. Report to the Manager and answer the user in 1–2 lines. Unfinished: leave the site working and put
    what is left under "In progress" in BACKLOG.md, in the same PR. A chat that hands over tells the
    user the next chat's title.

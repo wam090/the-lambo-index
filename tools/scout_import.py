@@ -288,7 +288,7 @@ def fired_at(run_date, hhmm=None):
     """The run's fire time: --fired-at HH:MM from its fire event, else the scheduled 00:47 UTC."""
     t = SCOUT_FIRE
     if hhmm is not None:
-        if type(hhmm) is not str or not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", hhmm):
+        if type(hhmm) is not str or not re.fullmatch(r"([01][0-9]|2[0-3]):[0-5][0-9]", hhmm):
             raise Bad("--fired-at: HH:MM (UTC), from the run's fire event")
         t = datetime.time(int(hhmm[:2]), int(hhmm[3:]))
     return datetime.datetime.combine(run_date, t, datetime.timezone.utc)
@@ -1064,7 +1064,8 @@ def catalog_at_self_test(tmpd):
                    GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@example.invalid")
         if date:
             env.update(GIT_AUTHOR_DATE=date, GIT_COMMITTER_DATE=date)
-        subprocess.run(["git", "-C", repo, *a], check=True, capture_output=True, env=env)
+        subprocess.run(["git", "-c", "core.hooksPath=/dev/null", "-c", "commit.gpgsign=false", "-C", repo, *a],
+                       check=True, capture_output=True, env=env)
     def put(text_):
         with open(os.path.join(repo, "tools", "catalog.py"), "w", encoding="utf-8") as fh:
             fh.write(text_)
@@ -1088,7 +1089,7 @@ def catalog_at_self_test(tmpd):
             pass
     except (OSError, subprocess.CalledProcessError) as e:
         fails.append(f"catalog_at self-test could not build its scratch repo: {e}")
-    for bad in ("0047", "00:47:59", "00:47+03:00", "24:00", "7:05"):
+    for bad in ("0047", "00:47:59", "00:47+03:00", "24:00", "7:05", "00:4\u0667", "0\u0660:47"):
         try:
             fired_at(datetime.date(2026, 11, 30), bad)
             fails.append(f"--fired-at {bad!r} accepted")

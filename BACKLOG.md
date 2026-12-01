@@ -136,7 +136,7 @@ history). Record each decision the user makes under Decisions, with its date.
       (2026-11-22); lm001, lma002, huracan-stj, fenomeno-roadster (2026-11-21). urus-concept needs a
       1280 px or larger photo to replace Urusside.jpg. Rejected: Automotive Rhythms (artvlive, media
       outlet). Flickr's image host blocks the Dev's container (429, "CIDR range blocked") on 23-26 and
-      29 Nov, so the full-size look holds #132, #134 and the held picks (p132: ericbaffalie 24715005673,
+      29 Nov and 1 Dec, so the full-size look holds #132, #134 and the held picks (p132: ericbaffalie 24715005673,
       25046152090; p147-gandini: pilot_michael 5674842308, 5674851826); the Dev retries in its normal
       flow, stops at the first 429 and never routes around it. Photo works Commons first (2026-11-29).
 - [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202; footer link to `m/` 2026-11-29).
