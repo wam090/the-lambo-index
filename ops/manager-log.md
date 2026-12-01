@@ -68,6 +68,7 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 |---|---|---|
 | Manager: nightly check (books the next first) | 2026-12-02 02:30, then daily | trig_01XNqiFSDJSi2TsUwJpxWuAT (send_later into Manager_v0.9; a new id each night) |
 | Weekly close | Thursdays 02:30, inside the nightly check | (same chain) |
+| Wake into Dev_0.14 (one-shot) | 2026-12-01 21:00 | trig_015sH7MZLpukMf4gS7GBLPk4 (#148, Flickr try, nits) |
 | Scout "Lambo Index scout" | Mondays 00:47 | trig_01UUEm7GWXBLcFjD7p3eHGRo |
 | Scout pointer into the Dev chat | Mondays 02:17 | trig_01JJwFnMSioxsrqfVdH8hAJB (into Dev_0.14, since 30 Nov 02:33 UTC; first run 7 Dec) |
 | Photo hunt into Photo_v0.3 | every second day 21:05 (5 21 */2 * *); next 1 Dec | trig_01RMsnmxHEHNumU6c4EhSKAD (no connectors) |
@@ -82,7 +83,7 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 |---|---|---|
 | Manager | Manager_v0.9 | since 23 Nov 21:01 UTC (created by Manager_v0.8); Opus 5.5 max; depth 7 of 8; 18% measured at 1 Dec 02:30 UTC (after auto-compaction); stays on with auto-compaction (G, 29 Nov) |
 | Dev | Dev_0.14 | since 29 Nov 21:01 UTC (created by Manager_v0.9); Opus 5.5 High; depth 8; 29% at 29 Nov 21:22 UTC; Scout pointer from 7 Dec; #132/#134, held picks, scout_import nits, the pointer-id PR. Dev_0.13 archived 30 Nov 02:35 UTC (30 Nov Scout run verified, nothing to import; handed over) |
-| Cyber | Cyber_v0.8 | since 24 Nov 21:13 UTC (Cyber_v0.7 full at 49%); Opus 5.5 High; depth 8 |
+| Cyber | Cyber_v0.8 | since 24 Nov 21:13 UTC (Cyber_v0.7 full at 49%); Opus 5.5 High; depth 8; about 45% on 1 Dec: Cyber_v0.9 when it reports full, with its hand-over list |
 | Photo | Photo_v0.3 | since 24 Nov 21:11 UTC (Photo_v0.2 full at 48%); Sonnet 5.5 High; depth 8; picks to Dev_0.14, copy to Cyber_v0.8 |
 | Web designer | Web designer | monthly design review only |
 
@@ -129,8 +130,9 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
   blocked") through another chat's container; the Manager withdrew such an order. 2026-11-26: this
   account cannot pass connectors to create_trigger; new tasks store mcp_connections [] (Cyber checks).
 - 2026-12-01 (Manager): an order for "tonight" needs a wake. Nothing woke Dev_0.14 at 21:00 UTC on
-  30 Nov, so the pointer-id PR slipped a night. A chat with work left at 03:00 UTC books its own
-  send_later for 21:00 UTC. Also from 1 Dec: the built-in GitHub MCP tools are retired; PRs and merges
+  30 Nov, so the pointer-id PR slipped a night. Depth-8 chats cannot create reminders or tasks
+  (send_later refused, Dev_0.14, 1 Dec), so a chat with work left at 03:00 UTC says so in its report
+  and the Manager books a one-shot wake into it (create_trigger, run_once_at 21:00 UTC). Also from 1 Dec: the built-in GitHub MCP tools are retired; PRs and merges
   use gh api (REST), merging with the full head sha Cyber cleared (pulls/<n>/merge -f sha=...).
 - Watch (Manager, 1 Dec): Lamborghini's planned fourth 2026 reveal at Art Basel Miami Beach (early
   December; model unconfirmed). The nightly search and the 7 Dec Scout run look for it.
