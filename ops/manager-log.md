@@ -15,7 +15,7 @@ Cyber's OK.
   extension or computer is connected to the Manager's cloud chat (checked 29 Nov 07:50 UTC), so the
   Manager cannot change the setting. It stays the user's action: at claude.ai/customize/connectors set
   every write or trading tool to need approval, or disconnect what the user does not use. Asked again.
-- 2026-11-30 L (asked 30 Nov, again 1-3 Dec; mockups https://claude.ai/artifact/Lsb6hB15NJhXUYCAo9c7fv): our own drawing for cars with no legal photo (the user's
+- 2026-11-30 L (asked 30 Nov, again 1-3 Dec; the Web designer's mockups are a private artifact, link given to the user in chat): our own drawing for cars with no legal photo (the user's
   H idea): A a spec card labelled "no photo" (pick), B a blueprint drawing, C keep the empty state. A
   yes lifts, for this use only, the 19 Nov rule against empty-state work and the no-image-files rule.
 - 2026-12-01 M (lean mode): lapsed when the usage limit reset on 3 Dec 12:00 UTC; no answer needed.
@@ -25,8 +25,10 @@ Cyber's OK.
   Flickr blocks the Dev's container, and the Dev looks at each one when the block lifts; C Commons
   only, close the Flickr queue. B changes who checks what, so it is the user's call. Cyber (3 Dec): B
   is not routing around the block, but it also moves per-image rights screening to Photo's single
-  look; six conditions: only passed accounts; Photo states per photo what it checked; the Dev takes all
-  facts from Flickr's metadata and rejects any mismatch; never a lead photo before the Dev's look;
+  look; six conditions: only passed accounts with no rule-A notice; Photo states per photo its title,
+  owner nsid, date taken, px and that it is a whole-car exterior with no mark but the owner's own and not
+  a scan, press shot, render or toy; the Dev takes all facts from Flickr's metadata and rejects any
+  mismatch (under 1280 px needs the Manager's OK); never a lead photo before the Dev's look;
   listed as pending the Dev's look; no compensating fetches. D (added 3 Dec, Dev's alternative): the
   user looks at the 14 Flickr photos and passes or fails each (about 10 minutes).
 
@@ -98,7 +100,7 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 | Dev | Dev_0.15 | since 3 Dec 21:02 UTC (created by Manager_v0.9; Dev_0.14 handed over at 44% and was archived 3 Dec 21:05 UTC); Opus 5.5 High; depth 8; Scout pointer from 7 Dec; #132/#134 and the held Flickr picks wait on N |
 | Cyber | Cyber_v0.9 | since 1 Dec 02:34 UTC (Cyber_v0.8 full at 47%, archived 1 Dec); Opus 5.5 High; depth 8 |
 | Photo | Photo_v0.4 | since 3 Dec 21:12 UTC (Photo_v0.3 full at 52%, archived); Sonnet 5.5 High; depth 8; picks to Dev_0.15, copies to Cyber_v0.9 and the Manager |
-| Web designer | Web designer | started by the user; monthly design review only (next 4 Dec 22:17 UTC); 24% on 3 Dec 21:05 UTC; L's mockups: https://claude.ai/artifact/Lsb6hB15NJhXUYCAo9c7fv |
+| Web designer | Web designer | started by the user; monthly design review only (next 4 Dec 22:17 UTC); 24% on 3 Dec 21:05 UTC; L's mockups: a private artifact (link in chat, not in this public repo) |
 
 ## Open loops
 
