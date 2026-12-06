@@ -30,7 +30,9 @@ Cyber's OK.
   a scan, press shot, render or toy; the Dev takes all facts from Flickr's metadata and rejects any
   mismatch (under 1280 px needs the Manager's OK); never a lead photo before the Dev's look;
   listed as pending the Dev's look; no compensating fetches. D (added 3 Dec, Dev's alternative): the
-  user looks at the 14 Flickr photos and passes or fails each (about 10 minutes).
+  user looks at the 14 Flickr photos and passes or fails each (about 10 minutes). 5 Dec: Flickr's image
+  host now blocks Photo's container too, so B is impossible while the block holds; the pick is now D,
+  else C rather than waiting.
 - 2026-12-05 Q: the Web designer's monthly review (4 Dec; live site at 390 and 1440 px, no overflow or
   console errors), at most 5 proposals, nothing built until the user says yes. Picks: yes to all, in
   this order: Q1 Compare on phone (M: no sideways scroll for 2 cars); Q3 desktop hero capped at about
@@ -88,16 +90,16 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 
 | What | When (UTC) | Task id |
 |---|---|---|
-| Manager: nightly check (books the next first) | 2026-12-06 02:30, then daily | trig_01R1Ac3tyVtFEPt4p3FkZdwe (send_later into Manager_v0.9; a new id each night) |
+| Manager: nightly check (books the next first) | 2026-12-07 02:30, then daily | trig_01MRP5CkF8HcuZy4LbLNRZj7 (send_later into Manager_v0.9; a new id each night) |
 | Weekly close | Thursdays 02:30, inside the nightly check | (same chain) |
-| Wake into the Dev chat (one-shot, booked by the Manager when a report lists leftover work) | none booked | the 1 Dec and 3 Dec wakes (trig_015sH7MZLpukMf4gS7GBLPk4, trig_017D8HecRttp4iNQoh38ui1s) fired |
+| Wake into the Dev chat (one-shot, booked by the Manager when work is left or ordered) | 2026-12-06 21:00 | trig_015iavSnLr8tpN6Q1gQAjKkU (Temerario Tricolore and Gallardo LP 550-2 Tricolore check); the 1 Dec and 3 Dec wakes fired |
 | Scout "Lambo Index scout" | Mondays 00:47 | trig_01UUEm7GWXBLcFjD7p3eHGRo |
 | Scout pointer into the Dev chat | Mondays 02:17 | trig_01B4B8Zj6nNMPGYEr8oQXzUZ (into Dev_0.15, since 3 Dec 21:03 UTC; first run 7 Dec; recorded by #154) |
 | Photo hunt into Photo_v0.4 | every second day 21:05 (5 21 */2 * *); next 5 Dec | trig_01FfpNCfTJJNz4G6QGPh4ARN (no connectors; since 3 Dec 21:12 UTC; recorded by #155) |
 | Design review into the Web designer | 22:17 on the 4th (CRON_TZ=Asia/Riyadh 17 1 5 * *); next 2026-12-04 | trig_01JDbq6TY7vhifMPmydkSxJX |
 | Disabled: Dev quality pass (done 2026-11-21) | — | trig_016Uth55kTrSNuvJWCzYFvNt |
 | Disabled: audit and its pointer (user stopped it 2026-11-21) | — | trig_01Cn6vQ1xuJLBWbq1Mis3pzS, trig_01EjzdfGNVt2i45bjf1LqeiD |
-| Gone: the Scout pointer into Dev_0.14, trig_01JJwFnMSioxsrqfVdH8hAJB (deleted 3 Dec 21:03 UTC); Photo_v0.3's photo hunt trig_01RMsnmxHEHNumU6c4EhSKAD (deleted 3 Dec 21:12 UTC); the Scout pointer into Dev_0.13, trig_01XCa3Um65LGiwb44KQckh4A (deleted 30 Nov 02:34 UTC after its 30 Nov run), and into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 Nov to 5 Dec (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
+| Gone: the Scout pointer into Dev_0.14, trig_01JJwFnMSioxsrqfVdH8hAJB (deleted 3 Dec 21:03 UTC); Photo_v0.3's photo hunt trig_01RMsnmxHEHNumU6c4EhSKAD (deleted 3 Dec 21:12 UTC); the Scout pointer into Dev_0.13, trig_01XCa3Um65LGiwb44KQckh4A (deleted 30 Nov 02:34 UTC after its 30 Nov run), and into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 Nov to 6 Dec (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
 
 ## Team (find chats by title, verify with get_session; models and effort: BACKLOG.md token plan)
 
@@ -140,6 +142,11 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
   already has 4). P: fenomeno-roadster may take rabiit's 1024 px front 3/4 (flickr:55673578647; Cyber
   passed rabiit 3 Dec); the rear crop 55673578642 is not used; as the car's lead photo it waits for the
   Dev's own full-size look whatever N says (Cyber's condition 4).
+
+- 6 Dec (Manager): catalogue gap found by the nightly search: the Temerario Tricolore (The Quail,
+  Monterey Car Week, Aug 2026; one-off or exclusive configuration, sources disagree) is missing, and so
+  is the Gallardo LP 550-2 Tricolore (2011). Dev_0.15 checks and adds them on two agreeing sources
+  (wake 6 Dec 21:00 UTC). The Scout missed the 2026 car: look at its new-car search after the 7 Dec run.
 
 ## Process fixes
 
