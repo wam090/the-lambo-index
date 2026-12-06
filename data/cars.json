@@ -1,6 +1,6 @@
 {
  "brand": "Lamborghini",
- "generated": "2026-11-29",
+ "generated": "2026-12-06",
  "famNames": {
   "Murcielago": "Murciélago",
   "Huracan": "Huracán",
@@ -9706,6 +9706,88 @@
    ]
   },
   {
+   "id": "gallardo-tricolore",
+   "family": "Gallardo",
+   "name": "Gallardo LP550-2 Tricolore",
+   "kind": "Limited series",
+   "year": 2011,
+   "end": null,
+   "body": "Coupé",
+   "engine": "5.2 L V10",
+   "eng": "V10",
+   "cv": 550,
+   "units": null,
+   "designer": "Luc Donckerwolke",
+   "wiki": "Lamborghini Gallardo",
+   "note": "Rear-drive LP550-2 with an Italian-flag stripe, for the 150th anniversary of Italian unification.",
+   "cats": [
+    "Lamborghini Gallardo LP550-2 Tricolore"
+   ],
+   "debut": false,
+   "imgs": [
+    {
+     "t": "2012 Lamborghini Gallardo (L140) LP 550-2 Tricolore coupe (2012-10-26) 01.jpg",
+     "h": "8/8c",
+     "n": "2012_Lamborghini_Gallardo_%28L140%29_LP_550-2_Tricolore_coupe_%282012-10-26%29_01.jpg",
+     "w": 3530,
+     "ht": 1865,
+     "a": "OSX",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "t": "2012 Lamborghini Gallardo (L140) LP 550-2 Tricolore coupe (2012-10-26) 02.jpg",
+     "h": "c/c8",
+     "n": "2012_Lamborghini_Gallardo_%28L140%29_LP_550-2_Tricolore_coupe_%282012-10-26%29_02.jpg",
+     "w": 4000,
+     "ht": 3000,
+     "a": "OSX",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "t": "2012 Lamborghini Gallardo (L140) LP 550-2 Tricolore coupe (2012-10-26) 02 (cropped).jpg",
+     "h": "1/16",
+     "n": "2012_Lamborghini_Gallardo_%28L140%29_LP_550-2_Tricolore_coupe_%282012-10-26%29_02_%28cropped%29.jpg",
+     "w": 4000,
+     "ht": 2025,
+     "a": "OSX",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "t": "Lamborghini Gallardo LP550-2 Tricolore -- Auto Chongqing -- 2012-06-07.jpg",
+     "h": "8/8d",
+     "n": "Lamborghini_Gallardo_LP550-2_Tricolore_--_Auto_Chongqing_--_2012-06-07.jpg",
+     "w": 1300,
+     "ht": 884,
+     "a": "Navigator84",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "t": "Lamborghini Gallardo LP550-2 Tricolore 2 -- Auto Chongqing -- 2012-06-07.jpg",
+     "h": "b/b6",
+     "n": "Lamborghini_Gallardo_LP550-2_Tricolore_2_--_Auto_Chongqing_--_2012-06-07.jpg",
+     "w": 1300,
+     "ht": 840,
+     "a": "Navigator84",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "t": "Lamborghini Gallardo LP550-2 Tricolore China 2014-04-25.jpg",
+     "h": "b/b3",
+     "n": "Lamborghini_Gallardo_LP550-2_Tricolore_China_2014-04-25.jpg",
+     "w": 1300,
+     "ht": 694,
+     "a": "Navigator84",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
    "id": "aventador-j",
    "family": "Aventador",
    "name": "Aventador J",
@@ -15711,6 +15793,27 @@
    "note": "Ad Personam edition in historic Miura colours for the Miura's 60th anniversary, shown at Monterey 2026.",
    "cats": [
     "Lamborghini Revuelto Miura 60° Homage"
+   ],
+   "debut": false,
+   "imgs": []
+  },
+  {
+   "id": "temerario-tricolore",
+   "family": "Temerario",
+   "name": "Temerario Tricolore",
+   "kind": "One-off",
+   "year": 2026,
+   "end": null,
+   "body": "Coupé",
+   "engine": "4.0 L twin-turbo V8 plug-in hybrid",
+   "eng": "Hybrid V8",
+   "cv": 920,
+   "units": null,
+   "designer": "Lamborghini Centro Stile",
+   "wiki": "Lamborghini Temerario",
+   "note": "Bespoke configuration in Italy's national colours, shown at The Quail during Monterey Car Week 2026.",
+   "cats": [
+    "Lamborghini Temerario Tricolore"
    ],
    "debut": false,
    "imgs": []
