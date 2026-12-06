@@ -124,7 +124,7 @@ history). Record each decision the user makes under Decisions, with its date.
 
 ## Next
 
-- [ ] **Photo gaps** (26 of 153 cars under 4 photos on 2026-11-29, 10 with none; new that night:
+- [ ] **Photo gaps** (26 of 153 cars under 4 photos on 2026-11-29, 10 with none; temerario-tricolore added 2026-12-06 with none; new that night:
       aventador-miura-homage 2, revuelto-miura-60 none; aventador-50 reached 4): Photo (Photo_v0.x) sends
       verified picks; the Dev checks each at full size and applies it. The 6 empty-state cars (urus-st-x,
       sc20, invencible, autentica, miura-jota, countach-evoluzione) have nothing legal (press, game, LEGO,
@@ -145,7 +145,11 @@ history). Record each decision the user makes under Decisions, with its date.
       "en.wikipedia.org page read" rule; tighten only if it matters.
 - [ ] **Owned / Wanted tracking** with notes, saved per browser, with export/import (accounts or a
       shared store would be needed for anything more).
-- [ ] **Spec doubts.** Temerario Super Trofeo (added 2026-11-23, no photos yet: none on Commons): power
+- [ ] **Spec doubts.** Tricolores (added 2026-12-06): Temerario Tricolore is "One-off" with units blank
+      (Lamborghini: "exclusive"/"bespoke configuration", no number; LUSSO: "a commission, not a limited
+      edition"); Gallardo LP550-2 Tricolore is "Limited series" with units blank (Lamborghini: "Special
+      Series", no number; the 150 on lambocars is a guess). Temerario Tricolore has no Commons photo yet.
+      Temerario Super Trofeo (added 2026-11-23, no photos yet: none on Commons): power
       left blank (outlets give 620, 640 and 650 hp); Wikipedia's "unveiled August 2025" cites a 2024
       article (outlets: Misano World Finals, 8 Nov 2025; the year agrees).
       Build numbers left blank because sources disagree: Countach LP400 (152–157),
