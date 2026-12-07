@@ -79,7 +79,7 @@ Cyber's OK.
 
 | Outcome | Due (Riyadh) | Status |
 |---|---|---|
-| Scout run of Mon 7 Dec handled the same day (PR merged, or run verified with nothing new) | Mon 7 Dec | open |
+| Scout run of Mon 7 Dec handled the same day (PR merged, or run verified with nothing new) | Mon 7 Dec | met 7 Dec: Dev_0.15 verified the run within the hour (SUCCEEDED, package OK, 0 cars, 0 fills) |
 | Any Lamborghini revealed this week (watch Art Basel Miami Beach) added within 2 days of its reveal | rolling | open |
 | The Flickr queue resolved per the user's answer N: held photos merged under the approved check, or the queue closed cleanly (#132 and #134 closed, BACKLOG updated) | Thu 10 Dec | open; waits on N |
 
@@ -90,16 +90,16 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 
 | What | When (UTC) | Task id |
 |---|---|---|
-| Manager: nightly check (books the next first) | 2026-12-07 02:30, then daily | trig_01MRP5CkF8HcuZy4LbLNRZj7 (send_later into Manager_v0.9; a new id each night) |
+| Manager: nightly check (books the next first) | 2026-12-08 02:30, then daily | trig_01ApCqGav8QkQ7pVNYGUrpHz (send_later into Manager_v0.9; a new id each night) |
 | Weekly close | Thursdays 02:30, inside the nightly check | (same chain) |
-| Wake into the Dev chat (one-shot, booked by the Manager when work is left or ordered) | 2026-12-06 21:00 | trig_015iavSnLr8tpN6Q1gQAjKkU (Temerario Tricolore and Gallardo LP 550-2 Tricolore check); the 1 Dec and 3 Dec wakes fired |
+| Wake into the Dev chat (one-shot, booked by the Manager when work is left or ordered) | none booked | the 1, 3 and 6 Dec wakes fired (the 6 Dec one, trig_015iavSnLr8tpN6Q1gQAjKkU: #159, #160) |
 | Scout "Lambo Index scout" | Mondays 00:47 | trig_01UUEm7GWXBLcFjD7p3eHGRo |
 | Scout pointer into the Dev chat | Mondays 02:17 | trig_01B4B8Zj6nNMPGYEr8oQXzUZ (into Dev_0.15, since 3 Dec 21:03 UTC; first run 7 Dec; recorded by #154) |
 | Photo hunt into Photo_v0.4 | every second day 21:05 (5 21 */2 * *); next 5 Dec | trig_01FfpNCfTJJNz4G6QGPh4ARN (no connectors; since 3 Dec 21:12 UTC; recorded by #155) |
 | Design review into the Web designer | 22:17 on the 4th (CRON_TZ=Asia/Riyadh 17 1 5 * *); next 2026-12-04 | trig_01JDbq6TY7vhifMPmydkSxJX |
 | Disabled: Dev quality pass (done 2026-11-21) | — | trig_016Uth55kTrSNuvJWCzYFvNt |
 | Disabled: audit and its pointer (user stopped it 2026-11-21) | — | trig_01Cn6vQ1xuJLBWbq1Mis3pzS, trig_01EjzdfGNVt2i45bjf1LqeiD |
-| Gone: the Scout pointer into Dev_0.14, trig_01JJwFnMSioxsrqfVdH8hAJB (deleted 3 Dec 21:03 UTC); Photo_v0.3's photo hunt trig_01RMsnmxHEHNumU6c4EhSKAD (deleted 3 Dec 21:12 UTC); the Scout pointer into Dev_0.13, trig_01XCa3Um65LGiwb44KQckh4A (deleted 30 Nov 02:34 UTC after its 30 Nov run), and into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 Nov to 6 Dec (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
+| Gone: the Scout pointer into Dev_0.14, trig_01JJwFnMSioxsrqfVdH8hAJB (deleted 3 Dec 21:03 UTC); Photo_v0.3's photo hunt trig_01RMsnmxHEHNumU6c4EhSKAD (deleted 3 Dec 21:12 UTC); the Scout pointer into Dev_0.13, trig_01XCa3Um65LGiwb44KQckh4A (deleted 30 Nov 02:34 UTC after its 30 Nov run), and into Dev_0.11 (deleted 26 Nov 02:32); Photo_v0.2's photo hunt (deleted 24 Nov 21:11); Manager_v0.9's nightly checks of 24 Nov to 7 Dec (fired); Manager_v0.8's nightly check and hand-over one-shot (23 Nov); older one-shots | — | trig_01Mg3Ti1kQqKQMim31ZDopNK, trig_01UW3TPS7GP5TxCLyV5T1ZE5, trig_01Mz7esHVfy7myECaVVtKxUi, trig_018DPnFn7bbAXACf6D7Wh3xv, trig_013nHtSsabYC6KrrAx5cjMQo, trig_01BxthqwJMg11J3NJtSFSLGy, trig_01EtXWQMmdDAeNpyM5PcYqFo, trig_01BnpQDwtsZJt2aV4GToCbcz, trig_01QDGQpXE7kdGo9iZSKPEXGo, trig_01XtDMzcr3U3N6fBS4ZWxjw1, trig_01731rLm8q5okfsPbxps39KW, trig_01AsZRpXJUkXwgh4EGCg7siV, trig_01QkdhVqFN45cdPEQttfjuXL |
 
 ## Team (find chats by title, verify with get_session; models and effort: BACKLOG.md token plan)
 
@@ -146,7 +146,11 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
 - 6 Dec (Manager): catalogue gap found by the nightly search: the Temerario Tricolore (The Quail,
   Monterey Car Week, Aug 2026; one-off or exclusive configuration, sources disagree) is missing, and so
   is the Gallardo LP 550-2 Tricolore (2011). Dev_0.15 checks and adds them on two agreeing sources
-  (wake 6 Dec 21:00 UTC). The Scout missed the 2026 car: look at its new-car search after the 7 Dec run.
+  (wake 6 Dec 21:00 UTC). Done 6 Dec: #159 (temerario-tricolore one-off, gallardo-tricolore limited
+  series, units blank for both, doubts in BACKLOG) and #160 (a duplicate crop dropped, Manager's call);
+  155 cars, 27 under 4 photos, 11 with none. The Scout's window is about one week, so it cannot catch
+  older gaps (Dev_0.15, 7 Dec): R, a one-time completeness check of special editions, goes to the user
+  at the 10 Dec close (the user stopped the nightly family audit on 21 Nov).
 
 ## Process fixes
 
