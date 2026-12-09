@@ -39,7 +39,8 @@ Package ("version": 1): one UTF-8 JSON object of at most 64 KB, keys exactly as 
   "unreachable": []                                  # SOURCE_HOSTS (v2: or EXTRA_HOSTS) hosts that failed
 }
 "opened" must hold an en.wikipedia.org page and a page from one press host, unless that side is
-listed in "unreachable" (Wikipedia, or every press host).
+listed in "unreachable" (Wikipedia, or every press host). A Wikipedia URL in "opened" must be a
+plain article path, https://en.wikipedia.org/wiki/<Title> with no query or namespace (wiki_article()).
 A car whose id already exists is a blank-fill: every field equals today's row except fields that are
 None today (perf: only if the car has no PERF entry yet). New ids go at the end of CARS. A new family
 is never a refresh: it touches src/app.js and tools/images.py, so it is a separate, normal PR.
@@ -174,6 +175,29 @@ def source(v, where, hosts=SOURCE_HOSTS):
     if u.scheme != "https" or port is not None or host not in hosts or u.netloc != host:
         raise Bad(f"{where}: must be https on one of {sorted(hosts)}")
 
+
+WIKI_BAD = set(':/#?\\<>[]{}|')
+
+
+def wiki_article(v):
+    """True for a plain en.wikipedia.org article URL (Cyber_v0.9, 2026-12-09): https, exact netloc,
+    no query, path /wiki/<title> with the title decoded once and holding no namespace colon, no
+    reserved or control character and no leftover %. Anything else does not count as a page read."""
+    try:
+        u = urllib.parse.urlsplit(v)
+        if u.scheme != "https" or u.netloc != "en.wikipedia.org" or u.port is not None or u.query:
+            return False
+    except ValueError:
+        return False
+    m = re.fullmatch(r"/wiki/(.+)", u.path)
+    if not m:
+        return False
+    try:
+        title = urllib.parse.unquote(m.group(1), errors="strict")
+    except UnicodeDecodeError:
+        return False
+    return (0 < len(title.encode("utf-8")) <= 255 and "%" not in title
+            and not any(c in WIKI_BAD or unicodedata.category(c) in ("Cc", "Cf") for c in title))
 
 def strict_keys(obj, keys, where):
     if type(obj) is not dict:
@@ -346,6 +370,8 @@ def validate(pkg, cat_path=CATALOG, run_date=None, today=None, gaps_cat=None):
         for j, u in enumerate(opened):
             try:
                 source(u, f"opened[{j}]", read_hosts)
+                if urllib.parse.urlsplit(u).hostname == "en.wikipedia.org" and not wiki_article(u):
+                    raise Bad(f"opened[{j}]: en.wikipedia.org URL is not a plain article path")
                 good.append(u)
             except Bad as e:
                 errs.append(str(e))
@@ -631,6 +657,7 @@ def self_test():
             "opened": ["https://en.wikipedia.org/wiki/Lamborghini", "https://www.evo.co.uk/lamborghini"],
             "unreachable": []}
     one = lambda **kw: dict(base, cars=[dict(good, **kw)])
+    wiki_only = lambda url: dict(base, cars=[], opened=[url, "https://www.evo.co.uk/lamborghini"])
     some_id = next(iter(load_catalog()[0]))
     js = json.dumps(base)
     cases = {
@@ -676,6 +703,21 @@ def self_test():
         "k opened upper-case host": dict(base, opened=base["opened"] + ["https://EN.WIKIPEDIA.ORG/wiki/X"]),
         "k unreachable dict": dict(base, unreachable=[{"h": "en.wikipedia.org"}]),
         "k opened nested": dict(base, opened=[["https://en.wikipedia.org/wiki/Lamborghini"], "https://www.evo.co.uk/lamborghini"]),
+        "l wiki /wiki/Special:Search?search=x": wiki_only("https://en.wikipedia.org/wiki/Special:Search?search=x"),
+        "l wiki /wiki/Special:Random": wiki_only("https://en.wikipedia.org/wiki/Special:Random"),
+        "l wiki /wiki/Talk:Lamborghini_Countach": wiki_only("https://en.wikipedia.org/wiki/Talk:Lamborghini_Countach"),
+        "l wiki /wiki/File:X.jpg": wiki_only("https://en.wikipedia.org/wiki/File:X.jpg"),
+        "l wiki /wiki/Category:Lamborghini": wiki_only("https://en.wikipedia.org/wiki/Category:Lamborghini"),
+        "l wiki /wiki/WP:V": wiki_only("https://en.wikipedia.org/wiki/WP:V"),
+        "l wiki /wiki/Lamborghini%3ACountach": wiki_only("https://en.wikipedia.org/wiki/Lamborghini%3ACountach"),
+        "l wiki /w/index.php?title=Lamborghini_X&action=edit&redlink=1": wiki_only("https://en.wikipedia.org/w/index.php?title=Lamborghini_X&action=edit&redlink=1"),
+        "l wiki /wiki/Lamborghini_Countach?oldid=1": wiki_only("https://en.wikipedia.org/wiki/Lamborghini_Countach?oldid=1"),
+        "l wiki /wiki/": wiki_only("https://en.wikipedia.org/wiki/"),
+        "l wiki /wiki/%2541": wiki_only("https://en.wikipedia.org/wiki/%2541"),
+        "l wiki /wiki/A%0AB": wiki_only("https://en.wikipedia.org/wiki/A%0AB"),
+        "l wiki port": wiki_only("https://en.wikipedia.org:443/wiki/X"),
+        "l wiki userinfo": wiki_only("https://user@en.wikipedia.org/wiki/X"),
+        "l wiki http": wiki_only("http://en.wikipedia.org/wiki/X"),
     }
     tmpd = tempfile.mkdtemp()
     cat, pk = os.path.join(tmpd, "catalog.py"), os.path.join(tmpd, "p.json")
@@ -695,6 +737,13 @@ def self_test():
                 fails.append(f"{name}: accepted")
             except Bad:
                 pass
+        for url in ("https://en.wikipedia.org/wiki/Lamborghini_Temerario",        # (l) plain articles pass
+                    "https://en.wikipedia.org/wiki/Lamborghini_Revuelto#History",
+                    "https://en.wikipedia.org/wiki/Lamborghini_Diablo_(1990%E2%80%931999)"):
+            try:
+                run(wiki_only(url))
+            except Bad as e:
+                fails.append(f"l wiki article {url}: rejected ({e})")
         evil = "x'); import os; os.system('id') #"         # (a) must import as an inert string
         run(one(note=evil))
         row, call = load_catalog(cat)[0]["zz-self-test"]
