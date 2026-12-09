@@ -52,6 +52,13 @@ const expect = (ok, msg) => { if (!ok) problems.push(msg); };
       expect(((await page.textContent('#sheet-panel')) || '').includes(c.name), `car page #/m/${c.id}: name "${c.name}" missing`);
     }
 
+    // "All photos" links a Commons category only when images.py found photos in it (build.py empties cats otherwise)
+    const allPhotos = () => n('#sheet-panel a.btn[href^="https://commons.wikimedia.org/wiki/Category:"]');
+    for (const c of [cars.find((x) => x.cats.length), cars.find((x) => !x.cats.length)].filter(Boolean)) {
+      await go('#/m/' + c.id);
+      expect(await allPhotos() === (c.cats.length ? 1 : 0), `car page #/m/${c.id}: "All photos" link ${c.cats.length ? 'missing' : 'shown for a category with no photos'}`);
+    }
+
     const withPhoto = cars.find((c) => c.imgs.length);
     await go('#/m/' + withPhoto.id);
     expect(await n('#stage-credit a[href^="https://github.com/wam090/the-lambo-index/issues/new"]') === 1, 'car page: "Report a photo" link missing');

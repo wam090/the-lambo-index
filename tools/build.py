@@ -59,7 +59,9 @@ for c in sorted(CARS, key=lambda c: (c["year"], CARS.index(c))):
 cars = []
 for c in CARS:
     d = {k: c[k] for k in keep}
-    d["cats"] = c["cats"][:1]
+    # "All photos" links the Commons category only when images.py found photos there (source set);
+    # otherwise the category may not exist, so the app shows no link.
+    d["cats"] = c["cats"][:1] if (images.get(c["id"]) or {}).get("source") else []
     d["debut"] = c["id"] in debuts
     if c["id"] in PERF:
         d["vmax"], d["vplus"], d["acc"] = PERF[c["id"]]
