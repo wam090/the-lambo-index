@@ -141,8 +141,6 @@ history). Record each decision the user makes under Decisions, with its date.
       flow, stops at the first 429 and never routes around it. Photo works Commons first (2026-11-29).
 - [ ] **Static car pages** (live 2026-11-22; IndexNow sent, HTTP 202; footer link to `m/` 2026-11-29).
       Parked (Manager, 2026-11-22): app cards linking to `m/<id>/`, JSON-LD.
-- [ ] **Scout import follow-up** (Cyber, non-blocking): a Wikipedia 404 in `opened` satisfies the
-      "en.wikipedia.org page read" rule; tighten only if it matters.
 - [ ] **Owned / Wanted tracking** with notes, saved per browser, with export/import (accounts or a
       shared store would be needed for anything more).
 - [ ] **Spec doubts.** Tricolores (added 2026-12-06): Temerario Tricolore is "One-off" with units blank
