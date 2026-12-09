@@ -50,7 +50,7 @@ BACKLOG.md: follow them; "your call" items there are the user's.
   sources), ending with a JSON package; it changes nothing.
 - **Wake tasks** (the Manager recreates each for a new chat of that role and deletes the old one):
   Dev quality pass `trig_016Uth55kTrSNuvJWCzYFvNt` (`17 1 * * *`; the pass finished 2026-11-21,
-  wake disabled); Dev Scout pointer `trig_01B4B8Zj6nNMPGYEr8oQXzUZ` (Mondays 02:17 UTC, prompt in
+  wake disabled); Dev Scout pointer `trig_016Q3D6RUJyrq33tEjqab74F` (Mondays 02:17 UTC, prompt in
   REFRESH.md Setup: the Dev reads the run's metadata with `get_trigger`, or the Manager hears it
   is missing); Photo hunt
   `trig_01FfpNCfTJJNz4G6QGPh4ARN` (`5 21 */2 * *`, deleted when the gaps are fixed); the design review.
