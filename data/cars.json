@@ -519,7 +519,7 @@
    "wiki": null,
    "note": "One-off coupé by Neri & Bonacini.",
    "cats": [
-    "Lamborghini 400GT Monza"
+    "Lamborghini 400 GT"
    ],
    "debut": false,
    "imgs": [
@@ -705,7 +705,7 @@
    "wiki": "Lamborghini Flying Star II",
    "note": "Touring's shooting brake on 400 GT mechanicals.",
    "cats": [
-    "Lamborghini Flying Star II"
+    "Lamborghini Flying Star II (smaller photos)"
    ],
    "debut": false,
    "imgs": [
@@ -1968,7 +1968,7 @@
    "wiki": "Lamborghini Miura",
    "note": "A handful of customer cars built in the spirit of the Jota.",
    "cats": [
-    "Lamborghini Miura SVJ"
+    "Lamborghini Miura P400 SV"
    ],
    "debut": false,
    "imgs": [
@@ -2256,7 +2256,7 @@
    "wiki": "Lamborghini Urraco",
    "note": "Lamborghini's first V8 and first 2+2 mid-engined car.",
    "cats": [
-    "Lamborghini Urraco P250"
+    "Lamborghini Urraco"
    ],
    "debut": true,
    "imgs": [
@@ -2532,7 +2532,7 @@
    "wiki": "Lamborghini Urraco",
    "note": "Three-litre, four-cam Urraco.",
    "cats": [
-    "Lamborghini Urraco P300"
+    "Lamborghini Urraco"
    ],
    "debut": false,
    "imgs": [
@@ -2964,7 +2964,7 @@
    "wiki": "Lamborghini Miura",
    "note": "Factory conversion of a Miura S to Jota-like specification.",
    "cats": [
-    "Lamborghini Miura SVR"
+    "Lamborghini Miura"
    ],
    "debut": false,
    "imgs": [
@@ -3060,7 +3060,7 @@
    "wiki": "Lamborghini Cheetah",
    "note": "Military off-road prototype, ancestor of the LM002.",
    "cats": [
-    "MTI-Lamborghini Cheetah"
+    "MTI-Lamborghini Cheetah (smaller photos)"
    ],
    "debut": true,
    "imgs": [
@@ -3136,7 +3136,7 @@
    "wiki": "Lamborghini Countach",
    "note": "Wider arches, fat Pirelli P7s and the optional V-wing.",
    "cats": [
-    "Lamborghini Countach LP400 S"
+    "Lamborghini Countach LP400S"
    ],
    "debut": false,
    "imgs": [
@@ -3654,7 +3654,7 @@
    "wiki": "Lamborghini Countach",
    "note": "Bigger 4.8-litre V12 for the early 1980s.",
    "cats": [
-    "Lamborghini Countach LP500 S"
+    "Lamborghini Countach LP500S"
    ],
    "debut": false,
    "imgs": [
@@ -4026,7 +4026,7 @@
    "wiki": "Lamborghini LM002",
    "note": "The 'Rambo Lambo': a Countach V12 in a desert truck.",
    "cats": [
-    "Lamborghini LM002"
+    "Lamborghini LM 002"
    ],
    "debut": true,
    "imgs": [
@@ -6461,7 +6461,7 @@
    "wiki": "Lamborghini Murciélago",
    "note": "Jade-green edition for the brand's 40th birthday.",
    "cats": [
-    "Lamborghini Murciélago 40th Anniversary"
+    "Lamborghini Murciélago"
    ],
    "debut": false,
    "imgs": [
@@ -6885,7 +6885,7 @@
    "wiki": "Lamborghini Gallardo",
    "note": "Two-tone special edition with a black roof.",
    "cats": [
-    "Lamborghini Gallardo SE"
+    "Lamborghini Gallardo (2003-2008)"
    ],
    "debut": false,
    "imgs": [
@@ -8519,7 +8519,7 @@
    "wiki": "Lamborghini Murciélago",
    "note": "Lighter, faster finale for the Murciélago; planned run of 350, no official final count.",
    "cats": [
-    "Lamborghini Murciélago LP670-4 SuperVeloce"
+    "Lamborghini Murciélago LP670-4 SV"
    ],
    "debut": false,
    "vmax": 342,
@@ -10464,7 +10464,7 @@
    "wiki": "Lamborghini Veneno",
    "note": "Nine open Venenos.",
    "cats": [
-    "Lamborghini Veneno Roadster"
+    "Lamborghini Veneno"
    ],
    "debut": false,
    "vmax": 355,
@@ -11013,7 +11013,7 @@
    "wiki": "Lamborghini Aventador",
    "note": "Lighter, louder SV with active aero.",
    "cats": [
-    "Lamborghini Aventador LP750-4 Superveloce"
+    "Lamborghini Aventador SV"
    ],
    "debut": false,
    "vmax": 350,
@@ -12273,7 +12273,7 @@
    "wiki": "Lamborghini Huracán",
    "note": "Open Performante.",
    "cats": [
-    "Lamborghini Huracán Performante Spyder"
+    "Lamborghini Huracán Spyder"
    ],
    "debut": false,
    "imgs": [
@@ -12587,7 +12587,7 @@
    "wiki": "Lamborghini Huracán",
    "note": "Performante engine with predictive vehicle dynamics.",
    "cats": [
-    "Lamborghini Huracán EVO"
+    "Lamborghini Huracán Evo"
    ],
    "debut": false,
    "imgs": [
@@ -12699,7 +12699,7 @@
    "wiki": "Lamborghini Huracán",
    "note": "Open EVO.",
    "cats": [
-    "Lamborghini Huracán EVO Spyder"
+    "Lamborghini Huracán Evo Spyder"
    ],
    "debut": false,
    "imgs": [
@@ -13192,7 +13192,7 @@
    "wiki": "Lamborghini Sián FKP 37",
    "note": "Lamborghini's first hybrid production car.",
    "cats": [
-    "Lamborghini Sián FKP 37"
+    "Lamborghini Sián"
    ],
    "debut": true,
    "vmax": 350,
@@ -13349,7 +13349,7 @@
    "wiki": "Lamborghini Huracán",
    "note": "Rear-wheel-drive EVO.",
    "cats": [
-    "Lamborghini Huracán EVO RWD"
+    "Lamborghini Huracán Evo"
    ],
    "debut": false,
    "imgs": [
@@ -13431,7 +13431,7 @@
    "wiki": "Lamborghini Sián FKP 37",
    "note": "Nineteen open Siáns.",
    "cats": [
-    "Lamborghini Sián Roadster"
+    "Lamborghini Sián"
    ],
    "debut": false,
    "vmax": 350,
@@ -13874,7 +13874,7 @@
    "wiki": "Lamborghini Aventador",
    "note": "The last series-production Lamborghini with a non-hybrid V12; 350 coupés and 250 roadsters.",
    "cats": [
-    "Lamborghini Aventador LP780-4 Ultimae"
+    "Lamborghini Aventador Ultimae"
    ],
    "debut": false,
    "vmax": 355,
