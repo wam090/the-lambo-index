@@ -156,9 +156,11 @@ history). Record each decision the user makes under Decisions, with its date.
       LP500 S (321–323), Urraco P200 (66–77), Murciélago SV (186 claimed, 268 found by a registry),
       Miura SVJ (about six), Diablo SV-R (31–34). Countach 25th Anniversary: 657 or 658. Gallardo
       LP560-4 restyle: Walter de Silva (Wikipedia) or Filippo Perini; we keep the original designer.
-- [ ] **"All photos" link to a Commons category that does not exist** (low priority): the car page
-      links `cats[0]` even when Commons has no such category (aventador-miura-homage,
-      revuelto-miura-60, temerario-super-trofeo); hide it when `images.py` found no category photos.
+- [ ] **"All photos" link target** (low priority, 2026-12-09): the link now shows only when `images.py`
+      found photos in a Commons category, but it still points at `cats[0]`; for 22 cars the photos came
+      from another category (e.g. countach-lp400s: "LP400 S" vs Commons "LP400S"), so `cats[0]` may not
+      exist. Linking the category `images.py` used (`source`) would fix it; it changes link targets, so
+      it needs the Manager's OK.
 
 ## Ideas
 

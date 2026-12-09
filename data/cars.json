@@ -1,6 +1,6 @@
 {
  "brand": "Lamborghini",
- "generated": "2026-12-06",
+ "generated": "2026-12-09",
  "famNames": {
   "Murcielago": "Murciélago",
   "Huracan": "Huracán",
@@ -386,9 +386,7 @@
    "designer": "Carrozzeria Touring",
    "wiki": null,
    "note": "Open Touring convertible on the 350 GT.",
-   "cats": [
-    "Lamborghini 350 GTS"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -2093,9 +2091,7 @@
    "designer": "Marcello Gandini (Bertone)",
    "wiki": "Lamborghini Jarama",
    "note": "Uprated Jarama with a removable roof option.",
-   "cats": [
-    "Lamborghini Jarama 400 GTS"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -2657,9 +2653,7 @@
    "designer": "Marcello Gandini (Bertone)",
    "wiki": "Lamborghini Urraco",
    "note": "Two-litre Urraco for the Italian tax regime.",
-   "cats": [
-    "Lamborghini Urraco P200"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -3599,9 +3593,7 @@
    "designer": "Giulio Alfieri",
    "wiki": "Lamborghini LM001",
    "note": "Rear-engined off-road prototype.",
-   "cats": [
-    "Lamborghini LM001"
-   ],
+   "cats": [],
    "debut": true,
    "imgs": [
     {
@@ -3631,9 +3623,7 @@
    "designer": "Giulio Alfieri",
    "wiki": "Lamborghini LMA002",
    "note": "Front-engined prototype that became the LM002.",
-   "cats": [
-    "Lamborghini LMA002"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -3897,9 +3887,7 @@
    "designer": "Spice Engineering",
    "wiki": "Lamborghini Countach QVX",
    "note": "Group C racer built by Spice for the British importer.",
-   "cats": [
-    "Lamborghini Countach QVX"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -4159,9 +4147,7 @@
    "designer": "Kevin Verduyn (Chrysler)",
    "wiki": "Lamborghini Portofino",
    "note": "Chrysler-designed four-door with scissor doors.",
-   "cats": [
-    "Lamborghini Portofino"
-   ],
+   "cats": [],
    "debut": true,
    "imgs": [
     {
@@ -4964,9 +4950,7 @@
    "designer": "Marcello Gandini",
    "wiki": "Lamborghini Diablo",
    "note": "Lightweight 30th-anniversary edition.",
-   "cats": [
-    "Lamborghini Diablo SE30"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -5202,9 +5186,7 @@
    "designer": "Marcello Gandini",
    "wiki": "Lamborghini Diablo",
    "note": "Factory Jota kit for the SE30.",
-   "cats": [
-    "Lamborghini Diablo SE30 Jota"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -6250,9 +6232,7 @@
    "designer": "Luc Donckerwolke (restyle)",
    "wiki": "Lamborghini Diablo",
    "note": "Final run of Diablos in Oro Elios and Marrone Eklipsis.",
-   "cats": [
-    "Lamborghini Diablo VT 6.0 SE"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -8338,9 +8318,7 @@
    "designer": "Luc Donckerwolke",
    "wiki": "Lamborghini Murciélago",
    "note": "Grigio Telesto roadster.",
-   "cats": [
-    "Lamborghini Murciélago LP650-4 Roadster"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -9357,9 +9335,7 @@
    "designer": "Reiter Engineering",
    "wiki": "Lamborghini Murciélago",
    "note": "FIA GT1 World Championship car.",
-   "cats": [
-    "Lamborghini Murciélago R-SV"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -10117,9 +10093,7 @@
    "designer": "Filippo Perini",
    "wiki": "Lamborghini Aventador",
    "note": "50th-anniversary Aventador in Giallo Maggio.",
-   "cats": [
-    "Lamborghini Aventador LP720-4 50° Anniversario"
-   ],
+   "cats": [],
    "debut": false,
    "vmax": 350,
    "vplus": false,
@@ -11722,9 +11696,7 @@
    "designer": "Filippo Perini",
    "wiki": "Lamborghini Aventador",
    "note": "Two-tone edition for the Miura's 50th anniversary, shown at Goodwood 2016.",
-   "cats": [
-    "Lamborghini Aventador Miura Homage"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -12595,9 +12567,7 @@
    "designer": "Squadra Corse",
    "wiki": null,
    "note": "Racing Urus for a one-make series mixing track and off-road racing, planned for 2020; the series did not go ahead.",
-   "cats": [
-    "Lamborghini Urus ST-X"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": []
   },
@@ -12955,9 +12925,7 @@
    "designer": "Squadra Corse",
    "wiki": "Lamborghini Huracán GT3",
    "note": "Updated GT3 car; won the GTD class at Daytona in 2019. EVO2 version from 2023.",
-   "cats": [
-    "Lamborghini Huracán GT3 Evo"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -13649,9 +13617,7 @@
    "designer": "Squadra Corse and Centro Stile",
    "wiki": null,
    "note": "Open-cockpit one-off for a single customer.",
-   "cats": [
-    "Lamborghini SC20"
-   ],
+   "cats": [],
    "debut": true,
    "imgs": []
   },
@@ -14510,9 +14476,7 @@
    "designer": "Mitja Borkert",
    "wiki": null,
    "note": "One of two final one-offs with the naturally aspirated V12.",
-   "cats": [
-    "Lamborghini Invencible"
-   ],
+   "cats": [],
    "debut": true,
    "imgs": []
   },
@@ -14531,9 +14495,7 @@
    "designer": "Mitja Borkert",
    "wiki": null,
    "note": "Open companion to the Invencible.",
-   "cats": [
-    "Lamborghini Auténtica"
-   ],
+   "cats": [],
    "debut": true,
    "imgs": []
   },
@@ -15214,9 +15176,7 @@
    "designer": "Mitja Borkert",
    "wiki": "Lamborghini Huracán",
    "note": "Ten-car farewell to the naturally aspirated V10, derived from the STO.",
-   "cats": [
-    "Lamborghini Huracán STJ"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": [
     {
@@ -15384,9 +15344,7 @@
    "designer": "Squadra Corse",
    "wiki": "Lamborghini Temerario",
    "note": "One-make series car with the GT3's engine, no hybrid; races from 2027, replacing the Huracán Super Trofeo.",
-   "cats": [
-    "Lamborghini Temerario Super Trofeo"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": []
   },
@@ -15530,9 +15488,7 @@
    "designer": "Mitja Borkert",
    "wiki": null,
    "note": "Open Fenomeno, shown at Imola in May 2026 and limited to 15 cars.",
-   "cats": [
-    "Lamborghini Fenomeno Roadster"
-   ],
+   "cats": [],
    "debut": false,
    "vmax": 340,
    "vplus": true,
@@ -15612,9 +15568,7 @@
    "designer": "Mitja Borkert",
    "wiki": "Lamborghini Revuelto",
    "note": "Sharper Revuelto with 50 CV more; the most powerful series-production Lamborghini.",
-   "cats": [
-    "Lamborghini Revuelto SV"
-   ],
+   "cats": [],
    "debut": false,
    "vmax": 345,
    "vplus": true,
@@ -15781,9 +15735,7 @@
    "designer": "Mitja Borkert",
    "wiki": "Lamborghini Revuelto",
    "note": "Ad Personam edition in historic Miura colours for the Miura's 60th anniversary, shown at Monterey 2026.",
-   "cats": [
-    "Lamborghini Revuelto Miura 60° Homage"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": []
   },
@@ -15802,9 +15754,7 @@
    "designer": "Lamborghini Centro Stile",
    "wiki": "Lamborghini Temerario",
    "note": "Bespoke configuration in Italy's national colours, shown at The Quail during Monterey Car Week 2026.",
-   "cats": [
-    "Lamborghini Temerario Tricolore"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": []
   },
@@ -15823,9 +15773,7 @@
    "designer": "Lamborghini Centro Stile",
    "wiki": "Lamborghini Temerario",
    "note": "Open Temerario with Lamborghini's first retractable hardtop; unveiled in Los Angeles in November 2026.",
-   "cats": [
-    "Lamborghini Temerario Spyder"
-   ],
+   "cats": [],
    "debut": false,
    "imgs": []
   }
