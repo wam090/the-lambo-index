@@ -128,8 +128,10 @@ history). Record each decision the user makes under Decisions, with its date.
       aventador-miura-homage 2, revuelto-miura-60 none; aventador-50 reached 4): Photo (Photo_v0.x) sends
       verified picks; the Dev checks each at full size and applies it. The 6 empty-state cars (urus-st-x,
       sc20, invencible, autentica, miura-jota, countach-evoluzione) have nothing legal (press, game, LEGO,
-      a Jota-spec conversion, magazine scans): Photo retries on 2026-12-03, and the Manager asks the user
-      about press photos. Rejected accounts: Marzal (45701009@N00, re-posting), Lokale Blicke
+      a Jota-spec conversion, magazine scans); a full retry on 2026-12-11 found nothing legal for any of
+      the 11 cars now in the empty state, and the Manager asks the user about press photos. The hunt
+      runs weekly (Wednesdays 21:05 UTC, Manager decision U, 2026-12-13) while Flickr blocks our
+      containers. Rejected accounts: Marzal (45701009@N00, re-posting), Lokale Blicke
       (157290793@N07, local news; fenomeno-roadster empty since 2026-11-21), darylchapman,
       raphael_belly_photography, kyter (written no-use notices), Perico001 (mark not tied to the
       account). Nothing legal yet: temerario-spyder (only press re-posts), urus-se-performante, bravo
