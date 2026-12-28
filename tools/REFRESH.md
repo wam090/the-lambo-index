@@ -102,8 +102,13 @@ not a source of trust: the Dev still verifies the run id in step 1.
    `list_events(<id>, kinds ["user"])`, oldest page: its first event is the fire, with
    `inbound_origin` trigger_fire for the Scout task `trig_01UUEm7GWXBLcFjD7p3eHGRo`, fire reason
    scheduled (manual only for a photo hunt the Manager announced) and a time between 00:47 and 01:00
-   UTC (a hunt: the time the Manager gave); `kinds ["system"]`: its init event shows
-   `mcp_servers: []` and no `mcp__` tools. The **run date** is the fire event's date (UTC) and the
+   UTC (a hunt: the time the Manager gave); `kinds ["system"]`: its init event shows either
+   `mcp_servers: []` and no `mcp__` tools, or exactly one server, `claude-artifacts` with source
+   `dynamic`, and no `mcp__` tools other than `mcp__claude-artifacts__*` (a platform server; Cyber,
+   2026-12-28). `get_trigger` must still show `mcp_connections: []`. In the second case, send Cyber
+   the run id and wait: Cyber reads the run's `assistant` events and clears the run only if none has
+   a `tool_use` whose name starts with `mcp__`. The Dev never reads them. Any other server, source or
+   `mcp__` tool fails the run. The **run date** is the fire event's date (UTC) and the
    **fire time** its HH:MM (UTC); never take either from the package. Then read only that run's final reply (`list_events` with kinds
    `["result"]`), never the rest of its transcript. Save the reply's JSON block to a file **outside
    the repo** (the scratchpad) **with the Write tool, never a shell heredoc, echo or printf** (a
