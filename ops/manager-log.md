@@ -15,9 +15,6 @@ Cyber's OK.
   extension or computer is connected to the Manager's cloud chat (checked 29 Nov 07:50 UTC), so the
   Manager cannot change the setting. It stays the user's action: at claude.ai/customize/connectors set
   every write or trading tool to need approval, or disconnect what the user does not use. Asked again.
-- 2026-11-30 L (asked 30 Nov, again 1-3 Dec; the Web designer's mockups are a private artifact, link given to the user in chat): our own drawing for cars with no legal photo (the user's
-  H idea): A a spec card labelled "no photo" (pick), B a blueprint drawing, C keep the empty state. A
-  yes lifts, for this use only, the 19 Nov rule against empty-state work and the no-image-files rule.
 - 2026-12-01 M (lean mode): lapsed when the usage limit reset on 3 Dec 12:00 UTC; no answer needed.
 - 2026-12-02 N: Flickr-hosted photos (about 12 photos for 7 cars, stuck since 23 Nov): A keep waiting;
   B (pick) interim, only for accounts Cyber passed: Photo's full-size look plus Cyber's account check
@@ -46,8 +43,6 @@ Cyber's OK.
   sources, Cyber checks each PR); R2 also add regional and capsule editions (for example Revuelto
   Impavido 2026, Aventador SVJ 63, Huracan EVO Fluo Capsule): many more, thinly documented rows. Since 21 Dec R1 also fills the 7 blank specs the Scout skipped
   (murcielago-lp650, murcielago-rgt, murcielago-roadster, murcielago-rsv, p132, p140, p147-gandini).
-- 2026-12-12 T: miura-jota has only private replicas or recreations on Commons (the one original no
-  longer exists; unlike B, no factory rebuild). Pick: keep it empty; L's card covers it.
 - 2026-12-14 V (after the user asked "traffic ?"): the user shares the site once in a Lamborghini
   community (only the user has the accounts; anything public needs the user's OK); the Web designer
   drafts the post. Pick: yes.
@@ -60,6 +55,15 @@ Cyber's OK.
 
 ## Decisions received (newest first)
 
+- 2026-12-29 L ("Let's try this. Any unlicensed photos that are missing, try to put a diecast or some
+  kind of drawing that resembles the car, something you generate, uh, hire an illustrator or something,
+  whatever you see fit. I vote more for the illustrator, so rather than a tacky diecast photo. So yeah,
+  let's think of that."): each car with no legal photo gets a drawing that resembles it, never a diecast
+  or model photo. The method is the Manager's call ("whatever you see fit"): our own drawings first, a
+  2-car pilot shown to the user before anything goes live; a paid illustrator only if the user still
+  wants one after the pilot. It lifts, for these drawings only, the 19 Nov rule against empty-state work
+  and the no-image-files rule. T closes with it: the Miura Jota gets a drawing, not replica photos
+  (read so, open to correction).
 - 2026-11-29 G ("its your job to do so"): the Manager handles its own succession. A Manager created
   at depth 8 could start no chats, so none is created: Manager_v0.9 stays on past 50% and the platform
   compacts its context at about 78% (auto-compact threshold 784k tokens); it keeps starting Dev, Cyber
@@ -194,6 +198,13 @@ Manager creates carry no connectors (connectors [], Cyber, 2026-11-23).
   f7b044a, cleared at 780f780); on Mondays, if Cyber's clear is not done by 03:00 UTC, the Manager books
   Cyber's 21:00 UTC wake. Lean mode 21-24 Dec and again from 28 Dec 21:06 UTC (seven-day usage warnings;
   reset 31 Dec 12:00 UTC): the 23 and 30 Dec photo hunts skipped.
+
+- 29 Dec (Manager), drawings (L): the Web designer draws a 2-car pilot, miura-jota and
+  temerario-tricolore. Each is our own side-profile drawing (SVG), proportions from published dimensions,
+  never traced from a photo, with no logos, badges or wordmarks, labelled "Illustration, not a photograph".
+  It is shown to the user as a private preview, starting Thu 31 Dec 21:00 UTC after the usage reset. If
+  the user likes it: the other 9 cars, then the Dev wires them in (a drawing gives way to a real licensed
+  photo when one is found), and Cyber checks (SVG without scripts or external links, CSP unchanged).
 
 ## Process fixes
 
